@@ -1,0 +1,47 @@
+(densicell-documentation)=
+# DensiCell – Nuclear density mapping in Python
+
+DensiCell is a Python toolkit for measuring how nuclei are distributed in fluorescence microscopy images. Its bundled model runs on a CPU and was trained on two-dimensional images of Hoechst-stained U2OS cells. It predicts nuclear density directly from the image. Summing that density gives an estimated count for the field without having to outline each nucleus.
+
+Two fields can have similar counts and very different patterns of crowding. DensiCell maps local density, measures variation across grid regions, and reports the percentage of each field above a crowding threshold. With the microscope’s pixel size, you can compare fields in nuclei per square millimetre. For experiments with several fields per well, the group tutorial shows how to give each independent replicate equal weight.
+
+To try DensiCell, follow the {doc}`quick start <quick-start>` with a bundled image. Pass its path to `dc.analyze()` and plot the result with `dc.pl.density()`. The {doc}`Python API reference <api/index>` lists the analysis, plotting and export functions. The {doc}`spatial plotting tutorial <spatial-plots>` shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.
+
+```{toctree}
+:caption: Getting started
+:maxdepth: 1
+
+installation
+quick-start
+```
+
+```{toctree}
+:caption: Tutorial
+:maxdepth: 1
+
+Code version <mapping-nuclear-density>
+gui-version
+```
+
+```{toctree}
+:caption: Use cases
+:maxdepth: 1
+
+spatial-plots
+comparing-fields
+comparing-experimental-groups
+```
+
+```{toctree}
+:maxdepth: 1
+
+API <api/index>
+```
+
+```{toctree}
+:caption: Project
+:maxdepth: 1
+
+authors
+GitHub <https://github.com/BIA4-course/2026-27-Group-07>
+```

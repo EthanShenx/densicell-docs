@@ -1,0 +1,41 @@
+# Installation
+
+DensiCell runs in a Python notebook on a CPU. The package includes the trained nuclear-density model and two example microscopy images. [DensiCell on PyPI](https://pypi.org/project/densicell/)
+
+## Install in Jupyter
+
+Open a notebook with a Python 3.11 or newer kernel. Run this cell to install DensiCell in the environment that the notebook uses.
+
+```ipython
+%pip install --upgrade densicell
+```
+
+If you previously imported DensiCell in this session, restart the kernel after upgrading. Then run this cell to check which version the notebook is using.
+
+```python
+import densicell as dc
+
+print(dc.__version__)
+```
+
+Once the version appears, you can analyze your first image. [Quick start](quick-start.md)
+
+(plotting-install)=
+## Install the repository build for spatial plotting
+
+The advanced plotting tutorial uses the functions in the current checkout. In the notebook environment, install the folder containing `pyproject.toml` and restart the kernel.
+
+```ipython
+%pip install "/path/to/2026-27-Group-07"
+```
+
+```python
+import densicell as dc
+print(dc.pl.__all__)
+```
+
+The list should include `density`, `hotspots`, `region_map`, `region_ecdf`, and `compare_density`. Continue to {doc}`the worked example <spatial-plots>`.
+
+## Run in Google Colab
+
+You can also run the public example in your browser. Open the notebook and choose **Runtime → Run all**. Its first cell installs DensiCell into the Colab session. [Open the example in Colab](https://colab.research.google.com/gist/EthanShenx/4c95b46179ea83f3022c4f7bbead7d19/densicell_demo.ipynb)

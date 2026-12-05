@@ -1,0 +1,8 @@
+image,group,replicate,pixel_size_um_x,pixel_size_um_y
+A1_site1.tif,A,A1,0.65,0.65
+A2_site1.tif,A,A2,0.65,0.65
+A2_site2.tif,A,A2,0.65,0.65
+A2_site3.tif,A,A2,0.65,0.65
+B1_site1.tif,B,B1,0.65,0.65
+B1_site2.tif,B,B1,0.65,0.65
+B2_site1.tif,B,B2,0.65,0.65

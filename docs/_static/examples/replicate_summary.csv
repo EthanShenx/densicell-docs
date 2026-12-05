@@ -1,0 +1,5 @@
+group,replicate,n_fields,mean_density,field_sd,density_unit
+A,A1,1,304.98971149462443,,nuclei/mm²
+A,A2,3,952.2550469824815,156.48847187796525,nuclei/mm²
+B,B1,2,1030.2137664600677,163.18062802103833,nuclei/mm²
+B,B2,1,1039.212814487844,,nuclei/mm²

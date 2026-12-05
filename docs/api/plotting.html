@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Plotting &#8212; DensiCell documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/scverse.min.css?v=673dde61" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/scverse-accent.css?v=47d75abc" />
+    <link rel="stylesheet" type="text/css" href="../_static/densicell.css?v=c7890e16" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../_static/documentation_options.js?v=2d066cf5"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script type="module" src="../_static/scripts/readthedocs-integration.js?v=474a8e60"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/plotting';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Batch analysis and export" href="batch.html" />
+    <link rel="prev" title="Analysis" href="analysis.html" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  <meta name="readthedocs-addons-api-version" content="1" />
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside class="bd-header-announcement d-print-none d-none" aria-label="Announcement" data-pst-announcement-url="https://scverse.org/announcement.html"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/densicell-logo.png" class="logo__image only-light" alt="DensiCell"/>
+    <img src="../_static/densicell-logo.png" class="logo__image only-dark pst-js-only" alt="DensiCell"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links" aria-label="Site navigation">
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quick-start.html">Quick start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorial</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../mapping-nuclear-density.html">Code version</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gui-version.html">GUI version</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../spatial-plots.html">Visualizing spatial heterogeneity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../comparing-fields.html">Compare microscopy fields on a shared density scale</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../comparing-experimental-groups.html">Comparing experimental groups</a></li>
+</ul>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="index.html">API</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="analysis.html">Analysis</a></li>
+<li class="toctree-l2 current active"><a aria-current="page" class="current reference internal" href="#">Plotting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="batch.html">Batch analysis and export</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">Meet the authors</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/BIA4-course/2026-27-Group-07">GitHub</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+      <div class="sidebar-primary-item"><readthedocs-flyout></readthedocs-flyout></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle primary-toggle"
+  aria-label="Site navigation"
+>
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">API</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Plotting</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle secondary-toggle"
+  aria-label="On this page"
+>
+  <span class="fa-solid fa-outdent"></span>
+</button></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  
+  
+  <section id="plotting">
+<h1>Plotting<a class="headerlink" href="#plotting" title="Link to this heading">#</a></h1>
+<p>The examples use <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">densicell</span> <span class="pre">as</span> <span class="pre">dc</span></code> and a result from <a class="reference internal" href="analysis.html#densicell.analyze" title="densicell.analyze"><code class="xref py py-func docutils literal notranslate"><span class="pre">analyze()</span></code></a>. For the four advanced plots, install the <a class="reference internal" href="../installation.html#plotting-install"><span class="std std-ref">repository build</span></a>. Single-field functions accept an optional Matplotlib axis and return the axis they draw on.</p>
+<section id="draw-a-density-map">
+<h2>Draw a density map<a class="headerlink" href="#draw-a-density-map" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.pl.density">
+<span class="sig-prename descclassname"><span class="pre">densicell.pl.</span></span><span class="sig-name descname"><span class="pre">density</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">result</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cmap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cividis'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vmax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.pl.density" title="Link to this definition">#</a></dt>
+<dd><p>Plot the smoothed local density and add a colour bar labelled in the field’s density units. Returns the Matplotlib <code class="docutils literal notranslate"><span class="pre">Axes</span></code> containing the heatmap.</p>
+<ul class="simple">
+<li><p><strong>result</strong> — An <a class="reference internal" href="analysis.html#densicell.api.AnalysisResult" title="densicell.api.AnalysisResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">AnalysisResult</span></code></a> from a single field.</p></li>
+<li><p><strong>ax</strong> — An existing Matplotlib axis. Omitting it creates a new figure.</p></li>
+<li><p><strong>cmap</strong> — A Matplotlib colour map.</p></li>
+<li><p><strong>vmax</strong> — An optional finite, nonnegative upper limit. The scale starts at zero and defaults to the field maximum. For an upper limit of zero, the displayed scale runs from zero to one.</p></li>
+</ul>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">densicell</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dc</span>
+
+<span class="c1"># result comes from dc.analyze(...)</span>
+<span class="n">ax</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">density</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"Local nuclear density"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="locate-crowded-pixels">
+<h2>Locate crowded pixels<a class="headerlink" href="#locate-crowded-pixels" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.pl.hotspots">
+<span class="sig-prename descclassname"><span class="pre">densicell.pl.</span></span><span class="sig-name descname"><span class="pre">hotspots</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">result</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.pl.hotspots" title="Link to this definition">#</a></dt>
+<dd><p>Overlay the stored crowding mask on the microscopy image, displaying the selected channel when one was specified. The title reports the percentage of crowded pixels and the cutoff in the field’s density units. To explore a different cutoff, pass a result returned by <a class="reference internal" href="analysis.html#densicell.api.with_crowding" title="densicell.api.with_crowding"><code class="xref py py-func docutils literal notranslate"><span class="pre">with_crowding()</span></code></a>.</p>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">ax</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">hotspots</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="map-individual-grid-regions">
+<h2>Map individual grid regions<a class="headerlink" href="#map-individual-grid-regions" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.pl.region_map">
+<span class="sig-prename descclassname"><span class="pre">densicell.pl.</span></span><span class="sig-name descname"><span class="pre">region_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">result</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cmap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cividis'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.pl.region_map" title="Link to this definition">#</a></dt>
+<dd><p>Draw each measured grid region at its pixel coordinates. Colour gives its estimated count divided by its area. Edge tiles retain their actual dimensions. The colour bar uses the same units as <code class="docutils literal notranslate"><span class="pre">result.regions[&quot;count_density&quot;]</span></code>.</p>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">ax</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">region_map</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">"viridis"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="read-the-cumulative-field-area">
+<h2>Read the cumulative field area<a class="headerlink" href="#read-the-cumulative-field-area" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.pl.region_ecdf">
+<span class="sig-prename descclassname"><span class="pre">densicell.pl.</span></span><span class="sig-name descname"><span class="pre">region_ecdf</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">result</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.pl.region_ecdf" title="Link to this definition">#</a></dt>
+<dd><p>Plot the area-weighted empirical cumulative distribution of regional count density. A point at (3, 80) means that 80% of the field area belongs to regions with density at or below 3 in the displayed units. Supply a common axis and a legend label per curve to compare fields with matching units and grid settings.</p>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">ax</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">region_ecdf</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Field 1"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="compare-local-density-across-fields">
+<h2>Compare local density across fields<a class="headerlink" href="#compare-local-density-across-fields" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.pl.compare_density">
+<span class="sig-prename descclassname"><span class="pre">densicell.pl.</span></span><span class="sig-name descname"><span class="pre">compare_density</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">results</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">labels</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cmap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cividis'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.pl.compare_density" title="Link to this definition">#</a></dt>
+<dd><p>Return a Matplotlib <code class="docutils literal notranslate"><span class="pre">Figure</span></code> containing the field maps in input order and one labelled colour bar. Supply a nonempty collection with matching model, object type, density units, calibration and analysis settings. The default panel labels are image names. To identify fields analyzed from arrays, supply one label per field.</p>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">densicell.api</span><span class="w"> </span><span class="kn">import</span> <span class="n">analyze_inputs</span>
+
+<span class="n">results</span><span class="p">,</span> <span class="n">errors</span><span class="p">,</span> <span class="n">profile</span> <span class="o">=</span> <span class="n">analyze_inputs</span><span class="p">([</span><span class="s2">"images/"</span><span class="p">])</span>
+<span class="n">fig</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">compare_density</span><span class="p">(</span><span class="n">results</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="s2">"field-comparison.png"</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><a class="reference internal" href="../spatial-plots.html"><span class="doc">Run these four examples on bundled microscopy fields</span></a></p>
+</section>
+<section id="set-the-limits-for-custom-subplots">
+<h2>Set the limits for custom subplots<a class="headerlink" href="#set-the-limits-for-custom-subplots" title="Link to this heading">#</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="densicell.exports.shared_density_maximum">
+<span class="sig-prename descclassname"><span class="pre">densicell.exports.</span></span><span class="sig-name descname"><span class="pre">shared_density_maximum</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">results</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#densicell.exports.shared_density_maximum" title="Link to this definition">#</a></dt>
+<dd><p>Return the largest <code class="docutils literal notranslate"><span class="pre">max_local_density</span></code> as a number in the common density units. Supply a nonempty sequence of results with the same model fingerprint, object type, units and analysis configuration. Incompatible results raise <code class="docutils literal notranslate"><span class="pre">DensiCellError</span></code>.</p>
+</dd></dl>
+
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">densicell.exports</span><span class="w"> </span><span class="kn">import</span> <span class="n">shared_density_maximum</span>
+
+<span class="c1"># results comes from analyze_batch(...) or analyze_inputs(...)</span>
+<span class="n">limit</span> <span class="o">=</span> <span class="n">shared_density_maximum</span><span class="p">(</span><span class="n">results</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">result</span> <span class="ow">in</span> <span class="n">results</span><span class="p">:</span>
+    <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">density</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="n">limit</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><a class="reference internal" href="../comparing-fields.html"><span class="doc">Compare microscopy fields on a shared density scale</span></a></p>
+</section>
+</section>
+
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="analysis.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Analysis</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="batch.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Batch analysis and export</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#draw-a-density-map">Draw a density map</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.pl.density"><code class="docutils literal notranslate"><span class="pre">densicell.pl.density()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#locate-crowded-pixels">Locate crowded pixels</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.pl.hotspots"><code class="docutils literal notranslate"><span class="pre">densicell.pl.hotspots()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#map-individual-grid-regions">Map individual grid regions</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.pl.region_map"><code class="docutils literal notranslate"><span class="pre">densicell.pl.region_map()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-the-cumulative-field-area">Read the cumulative field area</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.pl.region_ecdf"><code class="docutils literal notranslate"><span class="pre">densicell.pl.region_ecdf()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-local-density-across-fields">Compare local density across fields</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.pl.compare_density"><code class="docutils literal notranslate"><span class="pre">densicell.pl.compare_density()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#set-the-limits-for-custom-subplots">Set the limits for custom subplots</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#densicell.exports.shared_density_maximum"><code class="docutils literal notranslate"><span class="pre">densicell.exports.shared_density_maximum()</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

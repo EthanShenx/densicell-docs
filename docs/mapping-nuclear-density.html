@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Mapping nuclear density in a microscopy field &#8212; DensiCell documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/scverse.min.css?v=673dde61" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/scverse-accent.css?v=47d75abc" />
+    <link rel="stylesheet" type="text/css" href="_static/densicell.css?v=c7890e16" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="_static/documentation_options.js?v=2d066cf5"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script type="module" src="_static/scripts/readthedocs-integration.js?v=474a8e60"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'mapping-nuclear-density';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="GUI version" href="gui-version.html" />
+    <link rel="prev" title="Quick start" href="quick-start.html" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  <meta name="readthedocs-addons-api-version" content="1" />
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside class="bd-header-announcement d-print-none d-none" aria-label="Announcement" data-pst-announcement-url="https://scverse.org/announcement.html"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/densicell-logo.png" class="logo__image only-light" alt="DensiCell"/>
+    <img src="_static/densicell-logo.png" class="logo__image only-dark pst-js-only" alt="DensiCell"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links" aria-label="Site navigation">
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quick-start.html">Quick start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorial</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Code version</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gui-version.html">GUI version</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="spatial-plots.html">Visualizing spatial heterogeneity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="comparing-fields.html">Compare microscopy fields on a shared density scale</a></li>
+<li class="toctree-l1"><a class="reference internal" href="comparing-experimental-groups.html">Comparing experimental groups</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="api/index.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/analysis.html">Analysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/plotting.html">Plotting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/batch.html">Batch analysis and export</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="authors.html">Meet the authors</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/BIA4-course/2026-27-Group-07">GitHub</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+      <div class="sidebar-primary-item"><readthedocs-flyout></readthedocs-flyout></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle primary-toggle"
+  aria-label="Site navigation"
+>
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Mapping nuclear density in a microscopy field</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle secondary-toggle"
+  aria-label="On this page"
+>
+  <span class="fa-solid fa-outdent"></span>
+</button></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  
+  
+  <section id="mapping-nuclear-density-in-a-microscopy-field">
+<h1>Mapping nuclear density in a microscopy field<a class="headerlink" href="#mapping-nuclear-density-in-a-microscopy-field" title="Link to this heading">#</a></h1>
+<p>Two fields can contain the same number of nuclei and still look quite different under the microscope. Here we use one Hoechst-stained U2OS field to estimate the count, find the peak density, measure how evenly nuclei are distributed, identify crowded areas, and compare individual regions. All five measurements come from one call to <code class="docutils literal notranslate"><span class="pre">dc.analyze()</span></code>.</p>
+<section id="set-up-the-notebook">
+<h2>Set up the notebook<a class="headerlink" href="#set-up-the-notebook" title="Link to this heading">#</a></h2>
+<p>Use a Python 3.11 or newer kernel and choose <strong>Run all</strong>. The PyPI package includes the trained model and example images. This tutorial uses the CPU.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install -q "densicell==0.4.0.4"
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Note: you may need to restart the kernel to use updated packages.
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">importlib.resources</span><span class="w"> </span><span class="kn">import</span> <span class="n">files</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">densicell</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dc</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.colors</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListedColormap</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">tifffile</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="inspect-the-microscopy-field">
+<h2>Inspect the microscopy field<a class="headerlink" href="#inspect-the-microscopy-field" title="Link to this heading">#</a></h2>
+<p>The example is well A06, site 6 from the Broad Bioimage Benchmark Collection. Hoechst stains nuclear DNA. Look along the top edge of the image. Where do bright nuclear profiles sit close together, and where do you see gaps? <a class="reference external" href="https://bbbc.broadinstitute.org/BBBC039">BBBC039 dataset</a></p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">image_path</span> <span class="o">=</span> <span class="n">files</span><span class="p">(</span><span class="s2">"densicell"</span><span class="p">)</span><span class="o">.</span><span class="n">joinpath</span><span class="p">(</span><span class="s2">"assets"</span><span class="p">,</span> <span class="s2">"demo"</span><span class="p">,</span> <span class="s2">"field_01.tif"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">field</span> <span class="o">=</span> <span class="n">tifffile</span><span class="o">.</span><span class="n">imread</span><span class="p">(</span><span class="n">image_path</span><span class="p">)</span>
+<span class="n">low</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">percentile</span><span class="p">(</span><span class="n">field</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mf">99.8</span><span class="p">])</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">field</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">vmin</span><span class="o">=</span><span class="n">low</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="n">high</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hoechst fluorescence · </span><span class="si">{</span><span class="n">field</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> × </span><span class="si">{</span><span class="n">field</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> pixels"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_axis_off</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="Grayscale Hoechst microscopy field showing bright nuclei and gaps between groups of nuclei." src="_images/ba60e7fb8fd337d26f16230e17f245bd450fda33b8909a47d7ff92ac46f64601.png" />
+</div>
+</div>
+</section>
+<section id="how-many-nuclei-are-in-the-field">
+<h2>How many nuclei are in the field?<a class="headerlink" href="#how-many-nuclei-are-in-the-field" title="Link to this heading">#</a></h2>
+<p>Pass the path to the original image to DensiCell. Summing the predicted nuclear density across the field gives the count estimate. A fractional estimate is expected. The contrast limits used to display the TIFF affect only the figure.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">analyze</span><span class="p">(</span><span class="n">image_path</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Estimated </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s1">'estimated_count'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> nuclei"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">warning</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">warnings</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">warning</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Estimated 74.3 nuclei
+</pre></div>
+</div>
+</div>
+</div>
+<p>The bundled field has 71 annotated nuclei. The whole-field estimate gives us a reference point. Next, we can ask where those nuclei are concentrated.</p>
+</section>
+<section id="where-is-density-highest">
+<h2>Where is density highest?<a class="headerlink" href="#where-is-density-highest" title="Link to this heading">#</a></h2>
+<p>The heatmap shows nuclear density around each position, smoothed with a Gaussian bandwidth of 24 pixels by default. Read the field mean and maximum in the units printed below. The circle marks a pixel at the maximum. Coordinates are measured from the upper-left corner, with x increasing to the right and y downwards.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">unit</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"density_unit"</span><span class="p">]</span>
+<span class="n">mean_density</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"mean_local_density"</span><span class="p">]</span>
+<span class="n">peak_density</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"max_local_density"</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Mean local density: </span><span class="si">{</span><span class="n">mean_density</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">unit</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Maximum local density: </span><span class="si">{</span><span class="n">peak_density</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">unit</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">ax</span> <span class="o">=</span> <span class="n">dc</span><span class="o">.</span><span class="n">pl</span><span class="o">.</span><span class="n">density</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">peak_density</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="n">y</span><span class="p">,</span> <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">unravel_index</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">local_density</span><span class="o">.</span><span class="n">argmax</span><span class="p">(),</span> <span class="n">result</span><span class="o">.</span><span class="n">local_density</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">markerfacecolor</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Peak position: x = </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2">, y = </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s2"> pixels"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Mean local density: 2.05 nuclei/10,000 px²
+Maximum local density: 7.72 nuclei/10,000 px²
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Peak position: x = 218, y = 105 pixels
+</pre></div>
+</div>
+<img alt="Heatmap of local nuclear density with a circle at the maximum of the smoothed field and a colour bar showing the units." src="_images/7f217b1f373a20a9d70e1845f5e25d6b7e74acab3bd324ccf014a83f44a72631.png" />
+</div>
+</div>
+<p>In the bundled field, the peak is about 3.8 times the field mean. The circle locates the centre of a high-density neighbourhood at the current smoothing scale.</p>
+</section>
+<section id="how-evenly-are-nuclei-distributed">
+<h2>How evenly are nuclei distributed?<a class="headerlink" href="#how-evenly-are-nuclei-distributed" title="Link to this heading">#</a></h2>
+<p>DensiCell divides the field into grid regions up to 64 × 64 pixels and calculates the estimated count per unit area in each. The <strong>regional coefficient of variation (CV)</strong> is the area-weighted standard deviation of those regional densities divided by their area-weighted mean. Partial regions at the edges contribute in proportion to their area.</p>
+<p>A CV near zero means the regions have similar densities. A larger CV indicates more uneven seeding at this grid size. For example, a CV of 0.5 means the standard deviation is half the mean. Use the same grid size and comparable pixel scales when comparing fields.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">cv</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"regional_cv"</span><span class="p">]</span>
+<span class="k">if</span> <span class="n">cv</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Regional CV is undefined because the mean regional density is effectively zero."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Regional CV: </span><span class="si">{</span><span class="n">cv</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Regional density standard deviation: </span><span class="si">{</span><span class="n">cv</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">mean_density</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">unit</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Regional CV: 1.005
+Regional density standard deviation: 2.06 nuclei/10,000 px²
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">regions</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">regions</span>
+<span class="n">area_percent</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">regions</span><span class="p">[</span><span class="s2">"area_px"</span><span class="p">]</span> <span class="o">/</span> <span class="n">regions</span><span class="p">[</span><span class="s2">"area_px"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">regions</span><span class="p">[</span><span class="s2">"count_density"</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">weights</span><span class="o">=</span><span class="n">area_percent</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#357b88"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">mean_density</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#923c19"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Field mean"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Regional count density (</span><span class="si">{</span><span class="n">unit</span><span class="si">}</span><span class="s2">)"</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">"Field area (%)"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="Area-weighted histogram of regional count densities. The dashed line marks the field mean." src="_images/625f667220868a5110aad3d9fbbfb79cb4f1ca482bb4d5141d69358277d56e80.png" />
+</div>
+</div>
+<p>For this field, the regional standard deviation is about 100.5% of the mean across 99 grid regions. The histogram shows how much of the image lies in each density range.</p>
+</section>
+<section id="how-much-of-the-image-is-crowded">
+<h2>How much of the image is crowded?<a class="headerlink" href="#how-much-of-the-image-is-crowded" title="Link to this heading">#</a></h2>
+<p>The default cutoff is <strong>1.5 times the field’s mean local density</strong>. DensiCell records each pixel above that cutoff in the Boolean mask <code class="docutils literal notranslate"><span class="pre">result.crowded</span></code>. The percentage below uses the entire image as its denominator. Teal highlights the qualifying pixels on the original fluorescence image.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">cutoff</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"crowding_threshold"</span><span class="p">]</span>
+<span class="n">crowded_percent</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">summary</span><span class="p">[</span><span class="s2">"crowded_percent"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Crowding cutoff: </span><span class="si">{</span><span class="n">cutoff</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">unit</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Whole-field crowded area: </span><span class="si">{</span><span class="n">crowded_percent</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">field</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">vmin</span><span class="o">=</span><span class="n">low</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="n">high</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">crowded</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="n">ListedColormap</span><span class="p">([</span><span class="s2">"none"</span><span class="p">,</span> <span class="s2">"#00b5b4"</span><span class="p">]),</span>
+          <span class="n">vmin</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">interpolation</span><span class="o">=</span><span class="s2">"nearest"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"Teal marks local density above the cutoff"</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_axis_off</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Crowding cutoff: 3.08 nuclei/10,000 px²
+Whole-field crowded area: 29.47%
+</pre></div>
+</div>
+<img alt="Original Hoechst field with a translucent teal mask over pixels whose local density exceeds the field-relative crowding cutoff." src="_images/5bbf8398942a34907528d0e189b43547f8ecc1ada5d5cff4871e042822ab712c.png" />
+</div>
+</div>
+<p>The overlay covers 29.5% of the bundled field. To see how this fraction varies from one part of the image to another, apply the same cutoff within individual regions.</p>
+</section>
+<section id="which-regions-differ-and-by-how-much">
+<h2>Which regions differ, and by how much?<a class="headerlink" href="#which-regions-differ-and-by-how-much" title="Link to this heading">#</a></h2>
+<p>Inspect three neighbouring regions along the top edge using <code class="docutils literal notranslate"><span class="pre">result.regions</span></code>. Grid rows and columns start at zero. Each row in the table gives the <strong>estimated count</strong>, <strong>count per unit area</strong> (<code class="docutils literal notranslate"><span class="pre">count_density</span></code>), <strong>mean of the smoothed density map</strong> inside the region (<code class="docutils literal notranslate"><span class="pre">mean_local_density</span></code>), and <strong>percentage of that region above the crowding cutoff</strong>. Both density columns use the units printed with the heatmap. Smoothing lets nearby nuclei influence the map across a grid boundary.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">row_number</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">patches</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">regions</span><span class="o">.</span><span class="n">query</span><span class="p">(</span><span class="s2">"row == @row_number"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">columns</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"row"</span><span class="p">,</span> <span class="s2">"column"</span><span class="p">,</span> <span class="s2">"area_px"</span><span class="p">,</span> <span class="s2">"estimated_count"</span><span class="p">,</span> <span class="s2">"count_density"</span><span class="p">,</span>
+           <span class="s2">"mean_local_density"</span><span class="p">,</span> <span class="s2">"crowded_percent"</span><span class="p">]</span>
+<span class="n">patches</span><span class="p">[</span><span class="n">columns</span><span class="p">]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>row</th>
+      <th>column</th>
+      <th>area_px</th>
+      <th>estimated_count</th>
+      <th>count_density</th>
+      <th>mean_local_density</th>
+      <th>crowded_percent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0</td>
+      <td>0</td>
+      <td>4096</td>
+      <td>1.24</td>
+      <td>3.02</td>
+      <td>3.12</td>
+      <td>60.94</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>0</td>
+      <td>1</td>
+      <td>4096</td>
+      <td>2.54</td>
+      <td>6.19</td>
+      <td>4.60</td>
+      <td>95.34</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>0</td>
+      <td>2</td>
+      <td>4096</td>
+      <td>0.29</td>
+      <td>0.71</td>
+      <td>2.03</td>
+      <td>22.34</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p>For the bundled field, row 0, column 1 has an estimated 2.54 nuclei and column 2 has 0.29. Both regions cover 4,096 pixels. Their count densities are 6.19 and 0.71 nuclei per 10,000 square pixels. After smoothing, their mean local densities are 4.60 and 2.03 in the same units. The crowded area drops from 95.34% to 22.34%, a difference of <strong>73.00 percentage points</strong>.</p>
+<p>Compare the corresponding image crops below. The intensity limits are the same as in the full-field image.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">patches</span><span class="p">),</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mf">2.3</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">patches</span><span class="p">),</span> <span class="mf">2.5</span><span class="p">),</span> <span class="n">squeeze</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="n">patch</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">patches</span><span class="o">.</span><span class="n">itertuples</span><span class="p">()):</span>
+    <span class="n">crop</span> <span class="o">=</span> <span class="n">field</span><span class="p">[</span><span class="n">patch</span><span class="o">.</span><span class="n">y0</span><span class="p">:</span><span class="n">patch</span><span class="o">.</span><span class="n">y1</span><span class="p">,</span> <span class="n">patch</span><span class="o">.</span><span class="n">x0</span><span class="p">:</span><span class="n">patch</span><span class="o">.</span><span class="n">x1</span><span class="p">]</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">crop</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">vmin</span><span class="o">=</span><span class="n">low</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="n">high</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Column </span><span class="si">{</span><span class="n">patch</span><span class="o">.</span><span class="n">column</span><span class="si">}</span><span class="se">\n</span><span class="si">{</span><span class="n">patch</span><span class="o">.</span><span class="n">crowded_percent</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">% crowded area"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_axis_off</span><span class="p">()</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="Three adjacent fluorescence crops from the top row, labelled by grid column and percentage of crowded area." src="_images/b2f8d8282d6d7f4c55d2d80aeb273f42daaa56ba9abe5550ecb1e53b5eba05d6.png" />
+</div>
+</div>
+<p><strong>Try another row.</strong> On the bundled field, change <code class="docutils literal notranslate"><span class="pre">row_number</span></code> to <code class="docutils literal notranslate"><span class="pre">1</span></code> and rerun just the table and crops. Which of the three regions now has the largest crowded area fraction? Check the table against the fluorescence image. The analysis result already contains every region.</p>
+</section>
+<section id="python-quick-reference">
+<h2>Python quick reference<a class="headerlink" href="#python-quick-reference" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Question</p></th>
+<th class="head"><p>Measurement</p></th>
+<th class="head"><p>Where to find it</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>How many nuclei are in the field?</p></td>
+<td><p>Whole-field count estimate</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">result.summary[&quot;estimated_count&quot;]</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Where is density highest?</p></td>
+<td><p>Density map, field mean and maximum</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dc.pl.density(result)</span></code>, <code class="docutils literal notranslate"><span class="pre">result.summary[&quot;mean_local_density&quot;]</span></code>, <code class="docutils literal notranslate"><span class="pre">result.summary[&quot;max_local_density&quot;]</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>How evenly are nuclei distributed?</p></td>
+<td><p>Regional coefficient of variation</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">result.summary[&quot;regional_cv&quot;]</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>How much of the image is crowded?</p></td>
+<td><p>Whole-field percentage above the cutoff and a pixel mask</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">result.summary[&quot;crowded_percent&quot;]</span></code>, <code class="docutils literal notranslate"><span class="pre">result.crowded</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Which regions differ, and by how much?</p></td>
+<td><p>Counts, densities and crowding for each grid region</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">result.regions</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>With the repository build, use <code class="docutils literal notranslate"><span class="pre">dc.pl.hotspots(result)</span></code> to display the stored crowding mask, <code class="docutils literal notranslate"><span class="pre">dc.pl.region_map(result)</span></code> to map grid count densities, and <code class="docutils literal notranslate"><span class="pre">dc.pl.region_ecdf(result)</span></code> to read the percentage of field area at or below each density. See <a class="reference internal" href="api/plotting.html"><span class="std std-doc">the spatial plotting reference</span></a> for signatures and a link to the executed examples.</p>
+</section>
+<section id="try-your-own-field">
+<h2>Try your own field<a class="headerlink" href="#try-your-own-field" title="Link to this heading">#</a></h2>
+<p>Use a single-plane, single-channel TIFF from a comparable Hoechst-stained U2OS acquisition. In Jupyter, place the TIFF beside the notebook. In Colab, upload it in the <strong>Files</strong> panel and use <strong>Copy path</strong>. Replace the <code class="docutils literal notranslate"><span class="pre">image_path</span></code> assignment with your path, for example <code class="docutils literal notranslate"><span class="pre">image_path</span> <span class="pre">=</span> <span class="pre">&quot;my_field.tif&quot;</span></code>, and rerun from that cell with <code class="docutils literal notranslate"><span class="pre">row_number</span> <span class="pre">=</span> <span class="pre">0</span></code>.</p>
+<p>The default crowding cutoff varies with each field’s mean. For comparisons of absolute density across images, record pixel size and acquisition settings. <a class="reference external" href="https://pypi.org/project/densicell/0.4.0.4/">DensiCell 0.4.0.4 on PyPI</a></p>
+</section>
+</section>
+
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="quick-start.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Quick start</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="gui-version.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">GUI version</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#set-up-the-notebook">Set up the notebook</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inspect-the-microscopy-field">Inspect the microscopy field</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-many-nuclei-are-in-the-field">How many nuclei are in the field?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-is-density-highest">Where is density highest?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-evenly-are-nuclei-distributed">How evenly are nuclei distributed?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-much-of-the-image-is-crowded">How much of the image is crowded?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#which-regions-differ-and-by-how-much">Which regions differ, and by how much?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-quick-reference">Python quick reference</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#try-your-own-field">Try your own field</a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+<div class="tocsection sourcelink">
+  <a href="_sources/mapping-nuclear-density.ipynb" download>
+    <i class="fa-solid fa-download" aria-hidden="true"></i> Download notebook
+  </a>
+</div>
+
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

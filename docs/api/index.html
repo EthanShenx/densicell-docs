@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>API &#8212; DensiCell documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/scverse.min.css?v=673dde61" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/scverse-accent.css?v=47d75abc" />
+    <link rel="stylesheet" type="text/css" href="../_static/densicell.css?v=c7890e16" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../_static/documentation_options.js?v=2d066cf5"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script type="module" src="../_static/scripts/readthedocs-integration.js?v=474a8e60"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Analysis" href="analysis.html" />
+    <link rel="prev" title="Comparing experimental groups" href="../comparing-experimental-groups.html" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  <meta name="readthedocs-addons-api-version" content="1" />
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside class="bd-header-announcement d-print-none d-none" aria-label="Announcement" data-pst-announcement-url="https://scverse.org/announcement.html"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/densicell-logo.png" class="logo__image only-light" alt="DensiCell"/>
+    <img src="../_static/densicell-logo.png" class="logo__image only-dark pst-js-only" alt="DensiCell"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links" aria-label="Site navigation">
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quick-start.html">Quick start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorial</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../mapping-nuclear-density.html">Code version</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gui-version.html">GUI version</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../spatial-plots.html">Visualizing spatial heterogeneity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../comparing-fields.html">Compare microscopy fields on a shared density scale</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../comparing-experimental-groups.html">Comparing experimental groups</a></li>
+</ul>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a aria-current="page" class="current reference internal" href="#">API</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="analysis.html">Analysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="plotting.html">Plotting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="batch.html">Batch analysis and export</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../authors.html">Meet the authors</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/BIA4-course/2026-27-Group-07">GitHub</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+      <div class="sidebar-primary-item"><readthedocs-flyout></readthedocs-flyout></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle primary-toggle"
+  aria-label="Site navigation"
+>
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">API</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="header-article-item"><button
+  type="button"
+  class="pst-navbar-icon sidebar-toggle secondary-toggle"
+  aria-label="On this page"
+>
+  <span class="fa-solid fa-outdent"></span>
+</button></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  
+  
+  <section id="api">
+<h1>API<a class="headerlink" href="#api" title="Link to this heading">#</a></h1>
+<p>Import DensiCell as <code class="docutils literal notranslate"><span class="pre">dc</span></code> in a Python script or notebook. Start with <a class="reference internal" href="analysis.html#densicell.analyze" title="densicell.analyze"><code class="xref py py-func docutils literal notranslate"><span class="pre">analyze()</span></code></a> for one image and <a class="reference internal" href="plotting.html#densicell.pl.density" title="densicell.pl.density"><code class="xref py py-func docutils literal notranslate"><span class="pre">density()</span></code></a> to see its local density map.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">densicell</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dc</span>
+</pre></div>
+</div>
+<div class="toctree-wrapper compound">
+</div>
+<section id="analysis">
+<h2>Analysis<a class="headerlink" href="#analysis" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Entry</p></th>
+<th class="head"><p>Purpose</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="analysis.html#densicell.analyze" title="densicell.analyze"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.analyze</span></code></a></p></td>
+<td><p>Estimate count and spatial density in one image.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="analysis.html#densicell.AnalysisConfig" title="densicell.AnalysisConfig"><code class="xref py py-class docutils literal notranslate"><span class="pre">dc.AnalysisConfig</span></code></a></p></td>
+<td><p>Select a channel and set calibration, smoothing, grid and crowding parameters.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="analysis.html#densicell.api.AnalysisResult" title="densicell.api.AnalysisResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">densicell.api.AnalysisResult</span></code></a></p></td>
+<td><p>Access the field summary, regional table, density maps and crowding mask.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="analysis.html#densicell.api.Analyzer" title="densicell.api.Analyzer"><code class="xref py py-class docutils literal notranslate"><span class="pre">densicell.api.Analyzer</span></code></a></p></td>
+<td><p>Reuse a loaded model across images.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="analysis.html#densicell.api.with_crowding" title="densicell.api.with_crowding"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.api.with_crowding()</span></code></a></p></td>
+<td><p>Apply a new crowding cutoff to an existing prediction.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="plotting">
+<h2>Plotting<a class="headerlink" href="#plotting" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Entry</p></th>
+<th class="head"><p>Purpose</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="plotting.html#densicell.pl.density" title="densicell.pl.density"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.pl.density</span></code></a></p></td>
+<td><p>Draw the local density map on a Matplotlib axis.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="plotting.html#densicell.pl.hotspots" title="densicell.pl.hotspots"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.pl.hotspots</span></code></a></p></td>
+<td><p>Highlight crowded pixels on the microscopy image.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="plotting.html#densicell.pl.region_map" title="densicell.pl.region_map"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.pl.region_map</span></code></a></p></td>
+<td><p>Map the estimated count per unit area of each grid region.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="plotting.html#densicell.pl.region_ecdf" title="densicell.pl.region_ecdf"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.pl.region_ecdf</span></code></a></p></td>
+<td><p>Read the percentage of the field area at or below each regional density.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="plotting.html#densicell.pl.compare_density" title="densicell.pl.compare_density"><code class="xref py py-func docutils literal notranslate"><span class="pre">dc.pl.compare_density</span></code></a></p></td>
+<td><p>Compare compatible fields in one figure with a shared colour bar.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="plotting.html#densicell.exports.shared_density_maximum" title="densicell.exports.shared_density_maximum"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.exports.shared_density_maximum()</span></code></a></p></td>
+<td><p>Find a common upper colour limit for comparable fields.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="batch-analysis-and-export">
+<h2>Batch analysis and export<a class="headerlink" href="#batch-analysis-and-export" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Entry</p></th>
+<th class="head"><p>Purpose</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="batch.html#densicell.api.analyze_batch" title="densicell.api.analyze_batch"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.api.analyze_batch()</span></code></a></p></td>
+<td><p>Analyze files or folders and write a report, figures and tables.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="batch.html#densicell.api.analyze_inputs" title="densicell.api.analyze_inputs"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.api.analyze_inputs()</span></code></a></p></td>
+<td><p>Collect results, per-image errors and the model profile in memory.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="batch.html#densicell.exports.export_batch" title="densicell.exports.export_batch"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.exports.export_batch()</span></code></a></p></td>
+<td><p>Write a report and tables from results already in memory.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="batch.html#densicell.exports.export_image" title="densicell.exports.export_image"><code class="xref py py-func docutils literal notranslate"><span class="pre">densicell.exports.export_image()</span></code></a></p></td>
+<td><p>Save one field’s maps, images, measurements and settings.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../comparing-experimental-groups.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Comparing experimental groups</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="analysis.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Analysis</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analysis">Analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plotting">Plotting</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#batch-analysis-and-export">Batch analysis and export</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

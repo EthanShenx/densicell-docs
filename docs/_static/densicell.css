@@ -1,0 +1,89 @@
+.project-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-block-end: 1.25rem;
+}
+
+.project-badges a {
+  display: inline-flex;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 0.22rem;
+  background: #444e57;
+  color: white;
+  font-size: 0.75rem;
+  line-height: 1.5rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-badges a:hover,
+.project-badges a:focus-visible {
+  outline: 2px solid var(--pst-color-link);
+  outline-offset: 2px;
+  color: white;
+}
+
+.project-badges span,
+.project-badges strong {
+  padding-inline: 0.42rem;
+}
+
+.project-badges strong {
+  background: var(--badge-color);
+  font-weight: 600;
+}
+
+.badge-release { --badge-color: #17658a; }
+.badge-python { --badge-color: #366b4b; }
+.badge-license { --badge-color: #665184; }
+.badge-notebook { --badge-color: #915017; }
+
+.bd-docs-nav .bd-sidenav + .bd-sidenav {
+  margin-block-start: 1.25rem;
+}
+
+.bd-docs-nav .bd-sidenav + .bd-sidenav > li > a {
+  font-weight: var(--pst-sidebar-header-font-weight);
+}
+
+.bd-docs-nav .bd-sidenav + .bd-sidenav > li:not(.current) > a {
+  padding-inline-start: 0;
+}
+
+.bd-docs-nav .bd-sidenav + .bd-sidenav > li:not(.current) > a:not(:hover) {
+  color: var(--pst-color-text-base);
+}
+
+/* Use the theme's code-block frame for MyST-NB inputs, including in dark mode. */
+div.cell > div.cell_input {
+  border: 0;
+  background: transparent;
+}
+
+.cell_input pre {
+  border: 1px solid var(--pst-color-border);
+}
+
+.cell_output .text_html {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
+article dt.sig {
+  display: block;
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 575px) {
+  .bd-breadcrumbs .breadcrumb-item.active .ellipsis {
+    display: inline-block;
+    max-inline-size: 30vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: bottom;
+  }
+}
