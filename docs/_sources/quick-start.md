@@ -26,7 +26,7 @@ ax = dc.pl.density(result)
 
 Brighter areas have a higher estimated local density. With the default settings, the colour bar gives nuclei per 10,000 square pixels.
 
-For a closer look at this field, the {doc}`spatial plotting tutorial <spatial-plots>` shows the crowded pixels and the density of each grid region. It uses the {ref}`repository build <plotting-install>`. Browse the {doc}`plotting API <api/plotting>` for signatures and examples.
+For a closer look at this field, the {doc}`spatial plotting tutorial <spatial-plots>` shows the crowded pixels and the density of each grid region. For these plots, use {ref}`DensiCell 0.4.0.6 or later <plotting-install>`. Browse the {doc}`plotting API <api/plotting>` for signatures and examples.
 
 ## Use your own image
 

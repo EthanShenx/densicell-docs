@@ -1,6 +1,6 @@
 # Plotting
 
-The examples use `import densicell as dc` and a result from {py:func}`~densicell.analyze`. For the four advanced plots, install the {ref}`repository build <plotting-install>`. Single-field functions accept an optional Matplotlib axis and return the axis they draw on.
+The examples use `import densicell as dc` and a result from {py:func}`~densicell.analyze`. The four spatial plotting functions require {ref}`DensiCell 0.4.0.6 or later <plotting-install>` from PyPI. Single-field functions accept an optional Matplotlib axis and return the axis they draw on.
 
 ## Draw a density map
 

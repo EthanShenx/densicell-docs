@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=2d066cf5"></script>
+    <script src="_static/documentation_options.js?v=818e6e8e"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -451,7 +451,7 @@
 <section id="plot-both-fields-on-one-scale">
 <h2>Plot both fields on one scale<a class="headerlink" href="#plot-both-fields-on-one-scale" title="Link to this heading">#</a></h2>
 <p>A bright patch should represent the same density in both panels. The upper limit below is the largest local density seen anywhere in the batch. We pass it to each plotting call with <code class="docutils literal notranslate"><span class="pre">vmax</span></code>. The export option <code class="docutils literal notranslate"><span class="pre">colour_scale=&quot;shared&quot;</span></code> applied the same rule to the saved PNG files. Comparable acquisition conditions still matter when interpreting biological differences.</p>
-<p>With the repository build, <code class="docutils literal notranslate"><span class="pre">dc.pl.compare_density(results)</span></code> creates the complete shared-scale figure and checks compatibility. The example below shows how to customize the individual axes with the pinned release. <a class="reference internal" href="api/plotting.html"><span class="std std-doc">Compare the dedicated plotting functions</span></a>.</p>
+<p>In DensiCell 0.4.0.6 or later, <code class="docutils literal notranslate"><span class="pre">dc.pl.compare_density(results)</span></code> creates the complete shared-scale figure and checks compatibility. The example below shows how to customize the individual axes with the pinned release. <a class="reference external" href="https://ethanshenx.github.io/densicell-docs/api/plotting.html">Compare the dedicated plotting functions</a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">vmax</span> <span class="o">=</span> <span class="n">shared_density_maximum</span><span class="p">(</span><span class="n">results</span><span class="p">)</span>

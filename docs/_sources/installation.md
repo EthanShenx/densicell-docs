@@ -21,12 +21,12 @@ print(dc.__version__)
 Once the version appears, you can analyze your first image. [Quick start](quick-start.md)
 
 (plotting-install)=
-## Install the repository build for spatial plotting
+## Install DensiCell for spatial plotting
 
-The advanced plotting tutorial uses the functions in the current checkout. In the notebook environment, install the folder containing `pyproject.toml` and restart the kernel.
+The spatial plotting functions require DensiCell 0.4.0.6 or later. Run this cell to install a compatible release from PyPI, then restart the kernel if you already imported DensiCell.
 
 ```ipython
-%pip install "/path/to/2026-27-Group-07"
+%pip install --upgrade "densicell>=0.4.0.6"
 ```
 
 ```python
