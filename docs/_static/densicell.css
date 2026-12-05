@@ -7,14 +7,13 @@
 
 .project-badges a {
   display: inline-flex;
-  align-items: stretch;
-  overflow: hidden;
-  border-radius: 0.22rem;
-  background: #444e57;
+  align-items: center;
+  min-height: 24px;
+  border-radius: 4px;
   color: white;
-  font-size: 0.75rem;
-  line-height: 1.5rem;
+  font: normal 11px/18px Verdana, Geneva, "DejaVu Sans", sans-serif;
   text-decoration: none;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 80%);
   white-space: nowrap;
 }
 
@@ -27,12 +26,22 @@
 
 .project-badges span,
 .project-badges strong {
-  padding-inline: 0.42rem;
+  padding-inline: 5px;
+  /* Shields.io Plastic uses the same gloss across the label and value. */
+  background-image: linear-gradient(to bottom,
+    rgb(255 255 255 / 70%), rgb(170 170 170 / 10%) 10%,
+    rgb(0 0 0 / 30%) 90%, rgb(0 0 0 / 50%));
+}
+
+.project-badges span {
+  border-radius: 4px 0 0 4px;
+  background-color: #555;
 }
 
 .project-badges strong {
-  background: var(--badge-color);
-  font-weight: 600;
+  border-radius: 0 4px 4px 0;
+  background-color: var(--badge-color);
+  font-weight: inherit;
 }
 
 .badge-release { --badge-color: #17658a; }
