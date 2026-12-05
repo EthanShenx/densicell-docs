@@ -1,8 +1,9 @@
 (densicell-documentation)=
 # DensiCell – Nuclear density mapping in Python
 
-```{container} gui-launch
+```{container} launch-buttons
 [Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)
+[Open in Google Colab](https://colab.research.google.com/gist/EthanShenx/4c95b46179ea83f3022c4f7bbead7d19/densicell_demo.ipynb)
 ```
 
 DensiCell is a Python toolkit for measuring how nuclei are distributed in fluorescence microscopy images. Its bundled model runs on a CPU and was trained on two-dimensional images of Hoechst-stained U2OS cells. It predicts nuclear density directly from the image. Summing that density gives an estimated count for the field without having to outline each nucleus.

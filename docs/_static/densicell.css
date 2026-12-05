@@ -40,8 +40,14 @@
 .badge-license { --badge-color: #665184; }
 .badge-notebook { --badge-color: #915017; }
 
-.gui-launch a,
-.gui-launch a:visited {
+.launch-buttons p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.launch-buttons a,
+.launch-buttons a:visited {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -53,11 +59,11 @@
   text-decoration: none;
 }
 
-.gui-launch a:hover {
+.launch-buttons a:hover {
   text-decoration: underline;
 }
 
-.gui-launch a:focus-visible {
+.launch-buttons a:focus-visible {
   outline: 2px solid var(--pst-color-link);
   outline-offset: 3px;
 }
