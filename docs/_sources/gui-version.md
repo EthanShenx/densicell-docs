@@ -2,8 +2,14 @@
 
 Where are the crowded patches in a microscopy field? This walkthrough starts with a Hoechst-stained U2OS image bundled with DensiCell, then compares it with a second field. By the end you will have a report, heatmaps on a common density scale, and a table of measurements for each field.
 
+## Use the hosted demo
+
+The [public GUI project](https://github.com/EthanShenx/densicell-gui) is the entry point for the hosted demo. In the hosted app, start with **Single image → Case studies** or choose **Batch analysis → Bundled examples** to compare the two fields. The analysis and export controls work as shown below.
+
+An uploaded image is sent to the server for processing. The demo accepts single-frame PNG, JPEG and BMP images and single-page TIFFs, up to 2 million pixels and 16 MiB per uploaded file (32 MiB decoded). For images that need to stay on your computer, launch the local GUI. The local version also supports folders and separately trained models.
+
 (gui-launch)=
-## Launch the GUI
+## Launch the GUI on your computer
 
 Open a terminal and activate your Python environment (Python 3.11 or newer). If you need a new environment, the commands below create one in the current folder.
 
@@ -68,7 +74,7 @@ The preview lists the filename, image dimensions and channel count. Here the bun
 Both heatmaps now span 0 to 8.7 nuclei per 10,000 pixels². B20 reaches the top of that scale. A06 peaks at 7.72, so its densest patch appears less bright.
 ```
 
-For your own batch, choose **Upload files** or **Local folder**. The GUI accepts up to 20 images. Shared colours require compatible fields, including matching units, calibration, model and spatial settings. For a worked example of choosing the stain channel and calibrating a batch, see {doc}`comparing-fields`.
+For your own batch, choose **Upload files**. The local GUI also accepts a **Local folder** and supports up to 20 images. The hosted demo accepts up to two fields per batch. Shared colours require compatible fields, including matching units, calibration, model and spatial settings. For a worked example of choosing the stain channel and calibrating a batch, see {doc}`comparing-fields`.
 
 The default crowding rule still uses each field’s own mean. To compare the area above one numerical cutoff, choose **Shared absolute density** under **Crowding rule**.
 
@@ -91,4 +97,4 @@ Extract the ZIP and open `report.html` in a browser. Keep the extracted folder t
 | Heatmaps, overlays and figures highlighting crowded pixels | `heatmap.png`, `overlay.png` and `crowded.png` in each field’s folder under `images/` |
 | Density values and the colour limits used in the figures | `density.npy`, `local_density.npy` and `analysis.json` in the same folder |
 
-To compare independent experimental replicates, continue to {doc}`comparing-experimental-groups`. When you are finished with the GUI, press **Ctrl+C** in the terminal to stop the app.
+To compare independent experimental replicates, continue to {doc}`comparing-experimental-groups`. To stop the local app, press **Ctrl+C** in its terminal.

@@ -38,7 +38,7 @@ The list should include `density`, `hotspots`, `region_map`, `region_ecdf`, and 
 
 ## Install the graphical interface
 
-The GUI runs in a browser on your computer. Follow {ref}`Launch the GUI <gui-launch>` to install the GUI extra from PyPI and open the app. The walkthrough uses both bundled images.
+The {doc}`GUI tutorial <gui-version>` also covers the hosted demo. To run the GUI on your own computer, follow {ref}`Launch the GUI <gui-launch>` to install the GUI extra from PyPI and open the app. The walkthrough uses both bundled images.
 
 ## Run in Google Colab
 
