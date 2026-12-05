@@ -36,6 +36,10 @@ print(dc.pl.__all__)
 
 The list should include `density`, `hotspots`, `region_map`, `region_ecdf`, and `compare_density`. Continue to {doc}`the worked example <spatial-plots>`.
 
+## Install the graphical interface
+
+The GUI runs in a browser on your computer. Follow {ref}`Launch the GUI <gui-launch>` to install the GUI extra from PyPI and open the app. The walkthrough uses both bundled images.
+
 ## Run in Google Colab
 
 You can also run the public example in your browser. Open the notebook and choose **Runtime → Run all**. Its first cell installs DensiCell into the Colab session. [Open the example in Colab](https://colab.research.google.com/gist/EthanShenx/4c95b46179ea83f3022c4f7bbead7d19/densicell_demo.ipynb)
