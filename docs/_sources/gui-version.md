@@ -4,7 +4,7 @@ Where are the crowded patches in a microscopy field? This walkthrough starts wit
 
 ## Use the hosted demo
 
-The [public GUI project](https://github.com/EthanShenx/densicell-gui) is the entry point for the hosted demo. In the hosted app, start with **Single image → Case studies** or choose **Batch analysis → Bundled examples** to compare the two fields. The analysis and export controls work as shown below.
+**[Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)** in your browser. No installation is needed. Choose **Single image → Case studies** to analyze the first field, or **Batch analysis → Bundled examples** to compare both fields on a shared density scale.
 
 An uploaded image is sent to the server for processing. The demo accepts single-frame PNG, JPEG and BMP images and single-page TIFFs, up to 2 million pixels and 16 MiB per uploaded file (32 MiB decoded). For images that need to stay on your computer, launch the local GUI. The local version also supports folders and separately trained models.
 
