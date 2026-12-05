@@ -40,6 +40,28 @@
 .badge-license { --badge-color: #665184; }
 .badge-notebook { --badge-color: #915017; }
 
+.gui-launch a,
+.gui-launch a:visited {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.375rem;
+  background: var(--pst-color-link);
+  color: var(--pst-color-background);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gui-launch a:hover {
+  text-decoration: underline;
+}
+
+.gui-launch a:focus-visible {
+  outline: 2px solid var(--pst-color-link);
+  outline-offset: 3px;
+}
+
 .bd-docs-nav .bd-sidenav + .bd-sidenav {
   margin-block-start: 1.25rem;
 }
