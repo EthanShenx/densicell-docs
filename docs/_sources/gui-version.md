@@ -44,7 +44,7 @@ The two case studies come from BBBC039. A06 · Site 6 illustrates crowding, and 
 
 ## Analyze one image
 
-Under **Single image → Case studies**, click **Run A06 · Site 6 case study**. DensiCell runs the bundled nuclear model with its default spatial settings. **Estimated nuclei** gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.
+Leave the sidebar at its defaults and click **Run A06 · Site 6 case study** under **Single image → Case studies**. **Estimated nuclei** gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.
 
 In **Prediction view**, select **Heatmap** to compare the original image with its local density. Switch to **Crowded regions** to highlight pixels above the crowding threshold in orange. The default threshold is 1.5 times this field’s mean local density. **Crowded area** gives the percentage of the field above that threshold. **Regional variation (CV)** measures how unevenly nuclei are distributed across grid regions.
 
@@ -62,6 +62,24 @@ For your own field, select **Upload image**, choose a 2D microscopy image and ch
 The preview lists the filename, image dimensions and channel count. Here the bundled TIFF was uploaded through the same control you would use for your own field.
 ```
 
+## Explore the measurements after analysis
+
+Scroll below the heatmap to the regional density histogram. Each bar counts grid regions whose estimated count per unit area falls within the interval on the horizontal axis. Hover over a bar to read its density range and number of regions. Each grid region contributes once, including partial regions at the image edges. Open **Region measurements** to inspect individual regions.
+
+```{figure} images/gui/region-histogram.png
+:alt: Histogram of A06 regional densities. Most of its 99 regions fall in the two lowest density intervals, with a few above 15 nuclei per 10,000 square pixels.
+
+With a 64-pixel grid, 55 of the 99 regions in A06 fall in the lowest density interval. The heatmap shows where the denser regions occur.
+```
+
+Try these changes on A06. The GUI recalculates measurements from the existing prediction as you adjust the controls. You can also do this with uploaded images and completed batches.
+
+1. In **Advanced settings**, change **Region width (pixels)** from 64 to 128. The histogram and regional CV now describe 30 larger regions instead of 99. The whole-field estimate stays at 74.3 nuclei.
+2. Increase **Neighbourhood bandwidth (pixels)** to smooth the heatmap over a wider area. Select **Crowded regions** and adjust **Crowding rule** to see how the cutoff changes the highlighted area.
+3. If you know the specimen pixel dimensions, enable **Use physical pixel size** and enter the width and height in µm. The density axis and table now use nuclei/mm².
+
+For the shared-scale example below, restore the defaults of 64-pixel regions, 24-pixel bandwidth, no physical calibration, and a crowding cutoff of 1.5 times the image mean. When working with your own images, changing the stain channel or model requires a fresh analysis.
+
 ## Compare fields on a shared density scale
 
 1. Open **Batch analysis**. Under **Image source**, select **Bundled examples**, then click **Analyse batch (2 images)**.
@@ -78,6 +96,8 @@ For your own batch, choose **Upload files**. The local GUI also accepts a **Loca
 
 The default crowding rule still uses each field’s own mean. To compare the area above one numerical cutoff, choose **Shared absolute density** under **Crowding rule**.
 
+If your fields have different pixel sizes, supply both `pixel_size_um_x` and `pixel_size_um_y` for each named image in the **Optional group or calibration CSV**. Those per-image sizes take precedence over the sidebar calibration. After replacing the metadata CSV, click **Analyse batch** again.
+
 ## Export the results
 
 Stay in **Batch analysis**, scroll below the viewer and regional measurements, and click **Export results**. The download, `DensiCell_results.zip`, includes every successfully analyzed field in the batch. The exported figures use the selected colour scale and cover the full field, even if the viewer is zoomed in.
@@ -89,6 +109,8 @@ Export after choosing the colour scale and crowding rule you want recorded in th
 ```
 
 Extract the ZIP and open `report.html` in a browser. Keep the extracted folder together so the report can load its figures.
+
+If any field raised a warning or failed, read **Warnings and failed images** above the measurements. For example, a constant-intensity image can yield a zero estimate because it has no usable signal. Check its warning before interpreting zero as an absence of nuclei. A failed image has a filename and reason in the same section, with a link to `errors.csv`.
 
 | To inspect | Open |
 | --- | --- |

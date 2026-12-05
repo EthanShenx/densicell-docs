@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=818e6e8e"></script>
+    <script src="_static/documentation_options.js?v=0b9625cf"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -318,7 +318,7 @@ densicell<span class="w"> </span>gui
 </section>
 <section id="analyze-one-image">
 <h2>Analyze one image<a class="headerlink" href="#analyze-one-image" title="Link to this heading">#</a></h2>
-<p>Under <strong>Single image → Case studies</strong>, click <strong>Run A06 · Site 6 case study</strong>. DensiCell runs the bundled nuclear model with its default spatial settings. <strong>Estimated nuclei</strong> gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.</p>
+<p>Leave the sidebar at its defaults and click <strong>Run A06 · Site 6 case study</strong> under <strong>Single image → Case studies</strong>. <strong>Estimated nuclei</strong> gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.</p>
 <p>In <strong>Prediction view</strong>, select <strong>Heatmap</strong> to compare the original image with its local density. Switch to <strong>Crowded regions</strong> to highlight pixels above the crowding threshold in orange. The default threshold is 1.5 times this field’s mean local density. <strong>Crowded area</strong> gives the percentage of the field above that threshold. <strong>Regional variation (CV)</strong> measures how unevenly nuclei are distributed across grid regions.</p>
 <figure class="align-default" id="id2">
 <img alt="A06 microscopy image beside its density heatmap. Above the images are the estimated count, crowded area and regional CV." src="_images/analyze.png" />
@@ -334,6 +334,23 @@ densicell<span class="w"> </span>gui
 </figcaption>
 </figure>
 </section>
+<section id="explore-the-measurements-after-analysis">
+<h2>Explore the measurements after analysis<a class="headerlink" href="#explore-the-measurements-after-analysis" title="Link to this heading">#</a></h2>
+<p>Scroll below the heatmap to the regional density histogram. Each bar counts grid regions whose estimated count per unit area falls within the interval on the horizontal axis. Hover over a bar to read its density range and number of regions. Each grid region contributes once, including partial regions at the image edges. Open <strong>Region measurements</strong> to inspect individual regions.</p>
+<figure class="align-default" id="id4">
+<img alt="Histogram of A06 regional densities. Most of its 99 regions fall in the two lowest density intervals, with a few above 15 nuclei per 10,000 square pixels." src="_images/region-histogram.png" />
+<figcaption>
+<p><span class="caption-text">With a 64-pixel grid, 55 of the 99 regions in A06 fall in the lowest density interval. The heatmap shows where the denser regions occur.</span><a class="headerlink" href="#id4" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Try these changes on A06. The GUI recalculates measurements from the existing prediction as you adjust the controls. You can also do this with uploaded images and completed batches.</p>
+<ol class="arabic simple">
+<li><p>In <strong>Advanced settings</strong>, change <strong>Region width (pixels)</strong> from 64 to 128. The histogram and regional CV now describe 30 larger regions instead of 99. The whole-field estimate stays at 74.3 nuclei.</p></li>
+<li><p>Increase <strong>Neighbourhood bandwidth (pixels)</strong> to smooth the heatmap over a wider area. Select <strong>Crowded regions</strong> and adjust <strong>Crowding rule</strong> to see how the cutoff changes the highlighted area.</p></li>
+<li><p>If you know the specimen pixel dimensions, enable <strong>Use physical pixel size</strong> and enter the width and height in µm. The density axis and table now use nuclei/mm².</p></li>
+</ol>
+<p>For the shared-scale example below, restore the defaults of 64-pixel regions, 24-pixel bandwidth, no physical calibration, and a crowding cutoff of 1.5 times the image mean. When working with your own images, changing the stain channel or model requires a fresh analysis.</p>
+</section>
 <section id="compare-fields-on-a-shared-density-scale">
 <h2>Compare fields on a shared density scale<a class="headerlink" href="#compare-fields-on-a-shared-density-scale" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
@@ -341,25 +358,27 @@ densicell<span class="w"> </span>gui
 <li><p>In <strong>Image summaries</strong>, select the row for <code class="docutils literal notranslate"><span class="pre">field_01.tif</span></code>. Under <strong>Density colour scale</strong>, choose <strong>Shared across batch</strong> and leave <strong>Prediction view</strong> on <strong>Heatmap</strong>.</p></li>
 <li><p>Select <code class="docutils literal notranslate"><span class="pre">field_02.tif</span></code> in the same table. The viewer switches to the second field. The colour bar beneath the heatmap keeps the same limits, so a given colour represents the same local density in both fields.</p></li>
 </ol>
-<figure class="align-default" id="id4">
+<figure class="align-default" id="id5">
 <img alt="B20 selected in the two-row batch summary, with Shared across batch active and a heatmap ranging from 0 to 8.7 nuclei per 10,000 square pixels." src="_images/shared-scale.png" />
 <figcaption>
-<p><span class="caption-text">Both heatmaps now span 0 to 8.7 nuclei per 10,000 pixels². B20 reaches the top of that scale. A06 peaks at 7.72, so its densest patch appears less bright.</span><a class="headerlink" href="#id4" title="Link to this image">#</a></p>
+<p><span class="caption-text">Both heatmaps now span 0 to 8.7 nuclei per 10,000 pixels². B20 reaches the top of that scale. A06 peaks at 7.72, so its densest patch appears less bright.</span><a class="headerlink" href="#id5" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>For your own batch, choose <strong>Upload files</strong>. The local GUI also accepts a <strong>Local folder</strong> and supports up to 20 images. The hosted demo accepts up to two fields per batch. Shared colours require compatible fields, including matching units, calibration, model and spatial settings. For a worked example of choosing the stain channel and calibrating a batch, see <a class="reference internal" href="comparing-fields.html"><span class="doc">Compare microscopy fields on a shared density scale</span></a>.</p>
 <p>The default crowding rule still uses each field’s own mean. To compare the area above one numerical cutoff, choose <strong>Shared absolute density</strong> under <strong>Crowding rule</strong>.</p>
+<p>If your fields have different pixel sizes, supply both <code class="docutils literal notranslate"><span class="pre">pixel_size_um_x</span></code> and <code class="docutils literal notranslate"><span class="pre">pixel_size_um_y</span></code> for each named image in the <strong>Optional group or calibration CSV</strong>. Those per-image sizes take precedence over the sidebar calibration. After replacing the metadata CSV, click <strong>Analyse batch</strong> again.</p>
 </section>
 <section id="export-the-results">
 <h2>Export the results<a class="headerlink" href="#export-the-results" title="Link to this heading">#</a></h2>
 <p>Stay in <strong>Batch analysis</strong>, scroll below the viewer and regional measurements, and click <strong>Export results</strong>. The download, <code class="docutils literal notranslate"><span class="pre">DensiCell_results.zip</span></code>, includes every successfully analyzed field in the batch. The exported figures use the selected colour scale and cover the full field, even if the viewer is zoomed in.</p>
-<figure class="align-default" id="id5">
+<figure class="align-default" id="id6">
 <img alt="The Export results button beneath the regional measurements in the batch view." src="_images/export.png" />
 <figcaption>
-<p><span class="caption-text">Export after choosing the colour scale and crowding rule you want recorded in the report.</span><a class="headerlink" href="#id5" title="Link to this image">#</a></p>
+<p><span class="caption-text">Export after choosing the colour scale and crowding rule you want recorded in the report.</span><a class="headerlink" href="#id6" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>Extract the ZIP and open <code class="docutils literal notranslate"><span class="pre">report.html</span></code> in a browser. Keep the extracted folder together so the report can load its figures.</p>
+<p>If any field raised a warning or failed, read <strong>Warnings and failed images</strong> above the measurements. For example, a constant-intensity image can yield a zero estimate because it has no usable signal. Check its warning before interpreting zero as an absence of nuclei. A failed image has a filename and reason in the same section, with a link to <code class="docutils literal notranslate"><span class="pre">errors.csv</span></code>.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>To inspect</p></th>
@@ -437,6 +456,7 @@ densicell<span class="w"> </span>gui
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-the-hosted-demo">Use the hosted demo</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gui-launch">Launch the GUI on your computer</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyze-one-image">Analyze one image</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-measurements-after-analysis">Explore the measurements after analysis</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-fields-on-a-shared-density-scale">Compare fields on a shared density scale</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#export-the-results">Export the results</a></li>
 </ul>

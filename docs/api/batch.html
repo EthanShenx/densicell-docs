@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=818e6e8e"></script>
+    <script src="../_static/documentation_options.js?v=0b9625cf"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -310,7 +310,8 @@
 </pre></div>
 </div>
 <p>Pass the returned <code class="docutils literal notranslate"><span class="pre">results</span></code> to <a class="reference internal" href="plotting.html#densicell.pl.compare_density" title="densicell.pl.compare_density"><code class="xref py py-func docutils literal notranslate"><span class="pre">compare_density()</span></code></a> to inspect the fields together in a notebook.</p>
-<p>Open <code class="docutils literal notranslate"><span class="pre">results/report.html</span></code> to browse the run. <code class="docutils literal notranslate"><span class="pre">summary.csv</span></code> contains one row per successful field and <code class="docutils literal notranslate"><span class="pre">regions.csv</span></code> contains one row per grid region. When every field has a group and a replicate ID, <code class="docutils literal notranslate"><span class="pre">group_summary.csv</span></code> summarizes the mean densities of independent replicates. The experimental-groups notebook also shows how to save one row per replicate. <a class="reference internal" href="../comparing-experimental-groups.html"><span class="doc">Compare experimental groups</span></a></p>
+<p>Open <code class="docutils literal notranslate"><span class="pre">results/report.html</span></code> to browse the run. If a field raised a warning or failed, <strong>Warnings and failed images</strong> lists the filename and message above the measurements. When a field fails, that section also links to <code class="docutils literal notranslate"><span class="pre">errors.csv</span></code>. A constant-intensity field can complete with a zero count and a warning about unusable signal.</p>
+<p><code class="docutils literal notranslate"><span class="pre">summary.csv</span></code> contains one row per successful field and <code class="docutils literal notranslate"><span class="pre">regions.csv</span></code> contains one row per grid region. When every field has a group and a replicate ID, <code class="docutils literal notranslate"><span class="pre">group_summary.csv</span></code> summarizes the mean densities of independent replicates. The experimental-groups notebook also shows how to save one row per replicate. <a class="reference internal" href="../comparing-experimental-groups.html"><span class="doc">Compare experimental groups</span></a></p>
 </section>
 <section id="inspect-results-before-export">
 <h2>Inspect results before export<a class="headerlink" href="#inspect-results-before-export" title="Link to this heading">#</a></h2>

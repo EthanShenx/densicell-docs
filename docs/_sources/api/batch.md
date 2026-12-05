@@ -22,7 +22,9 @@ for error in errors:
 
 Pass the returned `results` to {py:func}`~densicell.pl.compare_density` to inspect the fields together in a notebook.
 
-Open `results/report.html` to browse the run. `summary.csv` contains one row per successful field and `regions.csv` contains one row per grid region. When every field has a group and a replicate ID, `group_summary.csv` summarizes the mean densities of independent replicates. The experimental-groups notebook also shows how to save one row per replicate. {doc}`Compare experimental groups </comparing-experimental-groups>`
+Open `results/report.html` to browse the run. If a field raised a warning or failed, **Warnings and failed images** lists the filename and message above the measurements. When a field fails, that section also links to `errors.csv`. A constant-intensity field can complete with a zero count and a warning about unusable signal.
+
+`summary.csv` contains one row per successful field and `regions.csv` contains one row per grid region. When every field has a group and a replicate ID, `group_summary.csv` summarizes the mean densities of independent replicates. The experimental-groups notebook also shows how to save one row per replicate. {doc}`Compare experimental groups </comparing-experimental-groups>`
 
 ## Inspect results before export
 
