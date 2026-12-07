@@ -10,7 +10,9 @@ DensiCell is a Python toolkit for measuring how nuclei are distributed in fluore
 
 Two fields can have similar counts and very different patterns of crowding. DensiCell maps local density, measures variation across grid regions, and reports the percentage of each field above a crowding threshold. With the microscope’s pixel size, you can compare fields in nuclei per square millimetre. For experiments with several fields per well, the group tutorial shows how to give each independent replicate equal weight.
 
-To try DensiCell, follow the {doc}`quick start <quick-start>` with a bundled image. Pass its path to `dc.analyze()` and plot the result with `dc.pl.density()`. For the same workflow in a browser, follow the {doc}`GUI tutorial <gui-version>`. The {doc}`Python API reference <api/index>` lists the analysis, plotting and export functions. The {doc}`spatial plotting tutorial <spatial-plots>` shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.
+To try DensiCell, follow the {doc}`quick start <quick-start>` with a bundled image. Pass its path to `dc.analyze()` and plot the result with `dc.pl.density()`. You can also explore that image step by step in your browser, from the whole-field count to side-by-side crops of two grid regions. Follow the {ref}`guided GUI analysis <guided-analysis>`.
+
+The {doc}`Python API reference <api/index>` lists the analysis, plotting and export functions. The {doc}`spatial plotting tutorial <spatial-plots>` shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.
 
 ```{toctree}
 :caption: Getting started

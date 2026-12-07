@@ -19,6 +19,8 @@ result = dc.analyze(image)
 print(result.summary["estimated_count"])
 ```
 
+The {ref}`guided GUI analysis <guided-analysis>` uses this same field. Open **Show Python equivalent** at each step to connect the image, measurements and regional crops to their Python expressions.
+
 ## Configure the analysis
 
 ```{py:class} densicell.AnalysisConfig

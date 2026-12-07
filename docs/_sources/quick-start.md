@@ -37,4 +37,4 @@ result = dc.analyze("images/my_field.tif")
 ax = dc.pl.density(result)
 ```
 
-To examine crowding, regional variation and the per-region table, follow the {doc}`code tutorial </mapping-nuclear-density>`. For a multichannel image or a measurement in nuclei/mm², follow {doc}`Compare microscopy fields on a shared density scale </comparing-fields>`.
+To examine crowding, regional variation and the per-region table, follow the {doc}`code tutorial </mapping-nuclear-density>` or work through the same field in the {ref}`guided GUI analysis <guided-analysis>`. For a multichannel image or a measurement in nuclei/mm², follow {doc}`Compare microscopy fields on a shared density scale </comparing-fields>`.

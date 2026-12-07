@@ -38,7 +38,7 @@ The list should include `density`, `hotspots`, `region_map`, `region_ecdf`, and 
 
 ## Install the graphical interface
 
-The {doc}`GUI tutorial <gui-version>` also covers the hosted demo. To run the GUI on your own computer, follow {ref}`Launch the GUI <gui-launch>` to install the GUI extra from PyPI and open the app. The walkthrough uses both bundled images.
+Open the hosted GUI to try the {ref}`six-step guided analysis <guided-analysis>` with the bundled A06 field. To run it on your own computer, follow {ref}`Launch the GUI <gui-launch>` to install the GUI extra and open the app.
 
 ## Run in Google Colab
 

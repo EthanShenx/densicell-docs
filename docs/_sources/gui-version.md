@@ -1,10 +1,10 @@
 # Explore nuclear density in the GUI
 
-Where are the crowded patches in a microscopy field? This walkthrough starts with a Hoechst-stained U2OS image bundled with DensiCell, then compares it with a second field. By the end you will have a report, heatmaps on a common density scale, and a table of measurements for each field.
+Where are the crowded patches in a microscopy field? Follow one Hoechst-stained U2OS field from the original image to a pair of grid regions. The guided analysis asks the same questions as the {doc}`Python tutorial <mapping-nuclear-density>`. Then compare two fields on a shared density scale and download their measurements.
 
 ## Use the hosted demo
 
-**[Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)** in your browser. No installation is needed. Choose **Single image → Case studies** to analyze the first field, or **Batch analysis → Bundled examples** to compare both fields on a shared density scale.
+**[Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)** in your browser. Choose **Guided analysis** to work through one field step by step. **Single image** opens the full results dashboard, and **Batch analysis** compares several fields.
 
 An uploaded image is sent to the server for processing. The demo accepts single-frame PNG, JPEG and BMP images and single-page TIFFs, up to 2 million pixels and 16 MiB per uploaded file (32 MiB decoded). For images that need to stay on your computer, launch the local GUI. The local version also supports folders and separately trained models.
 
@@ -34,15 +34,62 @@ python -m pip install --upgrade "densicell[gui]"
 densicell gui
 ```
 
-Open `http://127.0.0.1:8501` in your browser. Keep the terminal open while you work. The **Single image** tab opens with two case studies, so you can try the complete workflow before uploading any images.
+Open `http://127.0.0.1:8501` in your browser and keep the terminal open while you work.
+
+(guided-analysis)=
+## Guided analysis
+
+Open the **Guided analysis** tab and click **Start guided analysis**. Use **Next** to move through the six steps and **Back** to revisit a result. Open **Show Python equivalent** at any step to see how to do the same thing in a notebook.
 
 ```{figure} images/gui/launch.png
-:alt: DensiCell's Single image tab with the two bundled microscopy case studies and their Run buttons.
-
-The two case studies come from BBBC039. A06 · Site 6 illustrates crowding, and B20 · Site 2 illustrates seeding uniformity.
+:alt: Guided analysis is the first of three tabs. The Start guided analysis button opens the six-step walkthrough.
 ```
 
-## Analyze one image
+### 1. Inspect the image
+
+Choose **A06 · Site 6**, the field used in the Python tutorial. Look along its upper edge. Where do the bright nuclear profiles appear closest together? You will check that impression against the density map in step 3. To start with your own field, choose **Upload image**. For a multichannel image, select the channel containing the nuclear stain and check the preview. If you know the pixel size, enter both the width and height in µm here to report density in nuclei/mm².
+
+### 2. Estimate nuclei
+
+Click **Estimate nuclei**. A06 gives an estimate of **74.3 nuclei** with the default settings. DensiCell sums the predicted density across the image, so this estimate can be fractional. The remaining steps reuse this prediction.
+
+### 3. Find the highest density
+
+Locate the peak marker on the density map. With the default smoothing, the maximum for A06 is **7.72 nuclei per 10,000 px²**, about 3.8 times the field mean of **2.05**. The marker identifies the centre of a dense neighbourhood.
+
+```{figure} images/gui/guided-density.png
+:alt: The original A06 field sits beside its heatmap. A ring marks the brightest neighbourhood near the upper edge at x 218, y 105 pixels.
+```
+
+### 4. Assess regional variation
+
+Read the grid and histogram together. The grid shows where each region lies. The histogram shows how much **field area** falls within each regional density range. A partial region at the image edge contributes in proportion to its area. With the default 64-pixel grid, A06 has 99 regions. Their area-weighted standard deviation is **2.06 nuclei per 10,000 px²**, about the same as the field mean. The coefficient of variation (CV) is **1.005**.
+
+```{figure} images/gui/guided-variation.png
+:alt: A grid over the microscopy image beside a histogram of field area. Most of the field is in the two lowest density ranges. A dashed line marks the field mean.
+```
+
+### 5. Identify crowded areas
+
+With **Multiple of field mean** at **1.5**, **29.5%** of A06 lies above the threshold. Raise the cutoff and watch which patches remain highlighted. Return to 1.5 before continuing to reproduce the comparison below.
+
+```{figure} images/gui/guided-crowding.png
+:alt: The threshold slider is set to 1.5. Orange highlights the crowded patches on a copy of the original image.
+```
+
+### 6. Compare regions and export
+
+The table starts with row 0, column 1 and row 0, column 2 selected. Compare the microscopy crops with their measurements. Although the regions have the same area, **95.34%** of the first region and **22.34%** of the second are crowded under the default rule. Deselect a row and select another to compare a different pair.
+
+```{figure} images/gui/guided-regions.png
+:alt: Two selected table rows and their positions in the field appear above the export button. The region crops have estimated counts of 2.54 and 0.29 nuclei.
+```
+
+Click **Export results** to save the measurements for the whole field and all grid regions. Extract the ZIP and open `report.html` to review the results. See {ref}`the export file list <gui-export>` for the tables and figures. Choose **Start another field** to repeat the guide with a different image.
+
+## Explore the single-image dashboard
+
+Open **Single image → Case studies** for an overview of all the measurements. Both bundled case studies come from BBBC039. A06 · Site 6 illustrates crowding, and B20 · Site 2 illustrates seeding uniformity.
 
 Leave the sidebar at its defaults and click **Run A06 · Site 6 case study** under **Single image → Case studies**. **Estimated nuclei** gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.
 
@@ -62,7 +109,7 @@ For your own field, select **Upload image**, choose a 2D microscopy image and ch
 The preview lists the filename, image dimensions and channel count. Here the bundled TIFF was uploaded through the same control you would use for your own field.
 ```
 
-## Explore the measurements after analysis
+### Explore the measurements after analysis
 
 Scroll below the heatmap to the regional density histogram. Each bar counts grid regions whose estimated count per unit area falls within the interval on the horizontal axis. Hover over a bar to read its density range and number of regions. Each grid region contributes once, including partial regions at the image edges. Open **Region measurements** to inspect individual regions.
 
@@ -98,6 +145,7 @@ The default crowding rule still uses each field’s own mean. To compare the are
 
 If your fields have different pixel sizes, supply both `pixel_size_um_x` and `pixel_size_um_y` for each named image in the **Optional group or calibration CSV**. Those per-image sizes take precedence over the sidebar calibration. After replacing the metadata CSV, click **Analyse batch** again.
 
+(gui-export)=
 ## Export the results
 
 Stay in **Batch analysis**, scroll below the viewer and regional measurements, and click **Export results**. The download, `DensiCell_results.zip`, includes every successfully analyzed field in the batch. The exported figures use the selected colour scale and cover the full field, even if the viewer is zoomed in.

@@ -284,10 +284,10 @@
   
   <section id="explore-nuclear-density-in-the-gui">
 <h1>Explore nuclear density in the GUI<a class="headerlink" href="#explore-nuclear-density-in-the-gui" title="Link to this heading">#</a></h1>
-<p>Where are the crowded patches in a microscopy field? This walkthrough starts with a Hoechst-stained U2OS image bundled with DensiCell, then compares it with a second field. By the end you will have a report, heatmaps on a common density scale, and a table of measurements for each field.</p>
+<p>Where are the crowded patches in a microscopy field? Follow one Hoechst-stained U2OS field from the original image to a pair of grid regions. The guided analysis asks the same questions as the <a class="reference internal" href="mapping-nuclear-density.html"><span class="doc">Python tutorial</span></a>. Then compare two fields on a shared density scale and download their measurements.</p>
 <section id="use-the-hosted-demo">
 <h2>Use the hosted demo<a class="headerlink" href="#use-the-hosted-demo" title="Link to this heading">#</a></h2>
-<p><strong><a class="reference external" href="https://densicell-gui-version.streamlit.app/">Open DensiCell GUI</a></strong> in your browser. No installation is needed. Choose <strong>Single image → Case studies</strong> to analyze the first field, or <strong>Batch analysis → Bundled examples</strong> to compare both fields on a shared density scale.</p>
+<p><strong><a class="reference external" href="https://densicell-gui-version.streamlit.app/">Open DensiCell GUI</a></strong> in your browser. Choose <strong>Guided analysis</strong> to work through one field step by step. <strong>Single image</strong> opens the full results dashboard, and <strong>Batch analysis</strong> compares several fields.</p>
 <p>An uploaded image is sent to the server for processing. The demo accepts single-frame PNG, JPEG and BMP images and single-page TIFFs, up to 2 million pixels and 16 MiB per uploaded file (32 MiB decoded). For images that need to stay on your computer, launch the local GUI. The local version also supports folders and separately trained models.</p>
 </section>
 <section id="gui-launch">
@@ -308,16 +308,55 @@
 densicell<span class="w"> </span>gui
 </pre></div>
 </div>
-<p>Open <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:8501</span></code> in your browser. Keep the terminal open while you work. The <strong>Single image</strong> tab opens with two case studies, so you can try the complete workflow before uploading any images.</p>
-<figure class="align-default" id="id1">
-<img alt="DensiCell's Single image tab with the two bundled microscopy case studies and their Run buttons." src="_images/launch.png" />
-<figcaption>
-<p><span class="caption-text">The two case studies come from BBBC039. A06 · Site 6 illustrates crowding, and B20 · Site 2 illustrates seeding uniformity.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
-</figcaption>
+<p>Open <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:8501</span></code> in your browser and keep the terminal open while you work.</p>
+</section>
+<section id="guided-analysis">
+<span id="id1"></span><h2>Guided analysis<a class="headerlink" href="#guided-analysis" title="Link to this heading">#</a></h2>
+<p>Open the <strong>Guided analysis</strong> tab and click <strong>Start guided analysis</strong>. Use <strong>Next</strong> to move through the six steps and <strong>Back</strong> to revisit a result. Open <strong>Show Python equivalent</strong> at any step to see how to do the same thing in a notebook.</p>
+<figure class="align-default">
+<img alt="Guided analysis is the first of three tabs. The Start guided analysis button opens the six-step walkthrough." src="_images/launch.png" />
+</figure>
+<section id="inspect-the-image">
+<span id="1-inspect-the-image"></span><h3>1. Inspect the image<a class="headerlink" href="#inspect-the-image" title="Link to this heading">#</a></h3>
+<p>Choose <strong>A06 · Site 6</strong>, the field used in the Python tutorial. Look along its upper edge. Where do the bright nuclear profiles appear closest together? You will check that impression against the density map in step 3. To start with your own field, choose <strong>Upload image</strong>. For a multichannel image, select the channel containing the nuclear stain and check the preview. If you know the pixel size, enter both the width and height in µm here to report density in nuclei/mm².</p>
+</section>
+<section id="estimate-nuclei">
+<span id="2-estimate-nuclei"></span><h3>2. Estimate nuclei<a class="headerlink" href="#estimate-nuclei" title="Link to this heading">#</a></h3>
+<p>Click <strong>Estimate nuclei</strong>. A06 gives an estimate of <strong>74.3 nuclei</strong> with the default settings. DensiCell sums the predicted density across the image, so this estimate can be fractional. The remaining steps reuse this prediction.</p>
+</section>
+<section id="find-the-highest-density">
+<span id="3-find-the-highest-density"></span><h3>3. Find the highest density<a class="headerlink" href="#find-the-highest-density" title="Link to this heading">#</a></h3>
+<p>Locate the peak marker on the density map. With the default smoothing, the maximum for A06 is <strong>7.72 nuclei per 10,000 px²</strong>, about 3.8 times the field mean of <strong>2.05</strong>. The marker identifies the centre of a dense neighbourhood.</p>
+<figure class="align-default">
+<img alt="The original A06 field sits beside its heatmap. A ring marks the brightest neighbourhood near the upper edge at x 218, y 105 pixels." src="_images/guided-density.png" />
 </figure>
 </section>
-<section id="analyze-one-image">
-<h2>Analyze one image<a class="headerlink" href="#analyze-one-image" title="Link to this heading">#</a></h2>
+<section id="assess-regional-variation">
+<span id="4-assess-regional-variation"></span><h3>4. Assess regional variation<a class="headerlink" href="#assess-regional-variation" title="Link to this heading">#</a></h3>
+<p>Read the grid and histogram together. The grid shows where each region lies. The histogram shows how much <strong>field area</strong> falls within each regional density range. A partial region at the image edge contributes in proportion to its area. With the default 64-pixel grid, A06 has 99 regions. Their area-weighted standard deviation is <strong>2.06 nuclei per 10,000 px²</strong>, about the same as the field mean. The coefficient of variation (CV) is <strong>1.005</strong>.</p>
+<figure class="align-default">
+<img alt="A grid over the microscopy image beside a histogram of field area. Most of the field is in the two lowest density ranges. A dashed line marks the field mean." src="_images/guided-variation.png" />
+</figure>
+</section>
+<section id="identify-crowded-areas">
+<span id="5-identify-crowded-areas"></span><h3>5. Identify crowded areas<a class="headerlink" href="#identify-crowded-areas" title="Link to this heading">#</a></h3>
+<p>With <strong>Multiple of field mean</strong> at <strong>1.5</strong>, <strong>29.5%</strong> of A06 lies above the threshold. Raise the cutoff and watch which patches remain highlighted. Return to 1.5 before continuing to reproduce the comparison below.</p>
+<figure class="align-default">
+<img alt="The threshold slider is set to 1.5. Orange highlights the crowded patches on a copy of the original image." src="_images/guided-crowding.png" />
+</figure>
+</section>
+<section id="compare-regions-and-export">
+<span id="6-compare-regions-and-export"></span><h3>6. Compare regions and export<a class="headerlink" href="#compare-regions-and-export" title="Link to this heading">#</a></h3>
+<p>The table starts with row 0, column 1 and row 0, column 2 selected. Compare the microscopy crops with their measurements. Although the regions have the same area, <strong>95.34%</strong> of the first region and <strong>22.34%</strong> of the second are crowded under the default rule. Deselect a row and select another to compare a different pair.</p>
+<figure class="align-default">
+<img alt="Two selected table rows and their positions in the field appear above the export button. The region crops have estimated counts of 2.54 and 0.29 nuclei." src="_images/guided-regions.png" />
+</figure>
+<p>Click <strong>Export results</strong> to save the measurements for the whole field and all grid regions. Extract the ZIP and open <code class="docutils literal notranslate"><span class="pre">report.html</span></code> to review the results. See <a class="reference internal" href="#gui-export"><span class="std std-ref">the export file list</span></a> for the tables and figures. Choose <strong>Start another field</strong> to repeat the guide with a different image.</p>
+</section>
+</section>
+<section id="explore-the-single-image-dashboard">
+<h2>Explore the single-image dashboard<a class="headerlink" href="#explore-the-single-image-dashboard" title="Link to this heading">#</a></h2>
+<p>Open <strong>Single image → Case studies</strong> for an overview of all the measurements. Both bundled case studies come from BBBC039. A06 · Site 6 illustrates crowding, and B20 · Site 2 illustrates seeding uniformity.</p>
 <p>Leave the sidebar at its defaults and click <strong>Run A06 · Site 6 case study</strong> under <strong>Single image → Case studies</strong>. <strong>Estimated nuclei</strong> gives the count for the entire field. The estimate can be fractional because DensiCell sums a density map across the image.</p>
 <p>In <strong>Prediction view</strong>, select <strong>Heatmap</strong> to compare the original image with its local density. Switch to <strong>Crowded regions</strong> to highlight pixels above the crowding threshold in orange. The default threshold is 1.5 times this field’s mean local density. <strong>Crowded area</strong> gives the percentage of the field above that threshold. <strong>Regional variation (CV)</strong> measures how unevenly nuclei are distributed across grid regions.</p>
 <figure class="align-default" id="id2">
@@ -333,9 +372,8 @@ densicell<span class="w"> </span>gui
 <p><span class="caption-text">The preview lists the filename, image dimensions and channel count. Here the bundled TIFF was uploaded through the same control you would use for your own field.</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-</section>
 <section id="explore-the-measurements-after-analysis">
-<h2>Explore the measurements after analysis<a class="headerlink" href="#explore-the-measurements-after-analysis" title="Link to this heading">#</a></h2>
+<h3>Explore the measurements after analysis<a class="headerlink" href="#explore-the-measurements-after-analysis" title="Link to this heading">#</a></h3>
 <p>Scroll below the heatmap to the regional density histogram. Each bar counts grid regions whose estimated count per unit area falls within the interval on the horizontal axis. Hover over a bar to read its density range and number of regions. Each grid region contributes once, including partial regions at the image edges. Open <strong>Region measurements</strong> to inspect individual regions.</p>
 <figure class="align-default" id="id4">
 <img alt="Histogram of A06 regional densities. Most of its 99 regions fall in the two lowest density intervals, with a few above 15 nuclei per 10,000 square pixels." src="_images/region-histogram.png" />
@@ -350,6 +388,7 @@ densicell<span class="w"> </span>gui
 <li><p>If you know the specimen pixel dimensions, enable <strong>Use physical pixel size</strong> and enter the width and height in µm. The density axis and table now use nuclei/mm².</p></li>
 </ol>
 <p>For the shared-scale example below, restore the defaults of 64-pixel regions, 24-pixel bandwidth, no physical calibration, and a crowding cutoff of 1.5 times the image mean. When working with your own images, changing the stain channel or model requires a fresh analysis.</p>
+</section>
 </section>
 <section id="compare-fields-on-a-shared-density-scale">
 <h2>Compare fields on a shared density scale<a class="headerlink" href="#compare-fields-on-a-shared-density-scale" title="Link to this heading">#</a></h2>
@@ -368,8 +407,8 @@ densicell<span class="w"> </span>gui
 <p>The default crowding rule still uses each field’s own mean. To compare the area above one numerical cutoff, choose <strong>Shared absolute density</strong> under <strong>Crowding rule</strong>.</p>
 <p>If your fields have different pixel sizes, supply both <code class="docutils literal notranslate"><span class="pre">pixel_size_um_x</span></code> and <code class="docutils literal notranslate"><span class="pre">pixel_size_um_y</span></code> for each named image in the <strong>Optional group or calibration CSV</strong>. Those per-image sizes take precedence over the sidebar calibration. After replacing the metadata CSV, click <strong>Analyse batch</strong> again.</p>
 </section>
-<section id="export-the-results">
-<h2>Export the results<a class="headerlink" href="#export-the-results" title="Link to this heading">#</a></h2>
+<section id="gui-export">
+<span id="export-the-results"></span><h2>Export the results<a class="headerlink" href="#gui-export" title="Link to this heading">#</a></h2>
 <p>Stay in <strong>Batch analysis</strong>, scroll below the viewer and regional measurements, and click <strong>Export results</strong>. The download, <code class="docutils literal notranslate"><span class="pre">DensiCell_results.zip</span></code>, includes every successfully analyzed field in the batch. The exported figures use the selected colour scale and cover the full field, even if the viewer is zoomed in.</p>
 <figure class="align-default" id="id6">
 <img alt="The Export results button beneath the regional measurements in the batch view." src="_images/export.png" />
@@ -455,10 +494,21 @@ densicell<span class="w"> </span>gui
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-the-hosted-demo">Use the hosted demo</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gui-launch">Launch the GUI on your computer</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyze-one-image">Analyze one image</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-measurements-after-analysis">Explore the measurements after analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#guided-analysis">Guided analysis</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#inspect-the-image">1. Inspect the image</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estimate-nuclei">2. Estimate nuclei</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-highest-density">3. Find the highest density</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#assess-regional-variation">4. Assess regional variation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#identify-crowded-areas">5. Identify crowded areas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-regions-and-export">6. Compare regions and export</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-single-image-dashboard">Explore the single-image dashboard</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-measurements-after-analysis">Explore the measurements after analysis</a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-fields-on-a-shared-density-scale">Compare fields on a shared density scale</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#export-the-results">Export the results</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gui-export">Export the results</a></li>
 </ul>
   </nav></div>
 
