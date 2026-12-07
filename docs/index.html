@@ -31,10 +31,10 @@
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/styles/scverse.min.css?v=673dde61" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="_static/scverse-accent.css?v=47d75abc" />
-    <link rel="stylesheet" type="text/css" href="_static/densicell.css?v=d25a98e0" />
+    <link rel="stylesheet" type="text/css" href="_static/densicell.css?v=e5071cc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
@@ -290,7 +290,15 @@
 <a class="reference external" href="https://colab.research.google.com/gist/EthanShenx/4c95b46179ea83f3022c4f7bbead7d19/densicell_demo.ipynb">Open in Google Colab</a></p>
 </div>
 <p>DensiCell is a Python toolkit for measuring how nuclei are distributed in fluorescence microscopy images. Its bundled model runs on a CPU and was trained on two-dimensional images of Hoechst-stained U2OS cells. It predicts nuclear density directly from the image. Summing that density gives an estimated count for the field without having to outline each nucleus.</p>
-<p>Two fields can have similar counts and very different patterns of crowding. DensiCell maps local density, measures variation across grid regions, and reports the percentage of each field above a crowding threshold. With the microscope’s pixel size, you can compare fields in nuclei per square millimetre. For experiments with several fields per well, the group tutorial shows how to give each independent replicate equal weight.</p>
+<section id="watch-the-promo" aria-labelledby="promo-title">
+  <h2 id="promo-title">Watch the promo</h2>
+  <video class="densicell-promo" controls playsinline preload="none"
+         width="1280" height="720" poster="_static/media/densicell-promo.jpg"
+         aria-label="30-second DensiCell product demo">
+    <source src="_static/media/densicell-promo.mp4" type="video/mp4">
+    <a href="_static/media/densicell-promo.mp4">Download the DensiCell promo</a>
+  </video>
+</section><p>Two fields can have similar counts and very different patterns of crowding. DensiCell maps local density, measures variation across grid regions, and reports the percentage of each field above a crowding threshold. With the microscope’s pixel size, you can compare fields in nuclei per square millimetre. For experiments with several fields per well, the group tutorial shows how to give each independent replicate equal weight.</p>
 <p>To try DensiCell, follow the <a class="reference internal" href="quick-start.html"><span class="doc">quick start</span></a> with a bundled image. Pass its path to <code class="docutils literal notranslate"><span class="pre">dc.analyze()</span></code> and plot the result with <code class="docutils literal notranslate"><span class="pre">dc.pl.density()</span></code>. You can also explore that image step by step in your browser, from the whole-field count to side-by-side crops of two grid regions. Follow the <a class="reference internal" href="gui-version.html#guided-analysis"><span class="std std-ref">guided GUI analysis</span></a>.</p>
 <p>The <a class="reference internal" href="api/index.html"><span class="doc">Python API reference</span></a> lists the analysis, plotting and export functions. The <a class="reference internal" href="spatial-plots.html"><span class="doc">spatial plotting tutorial</span></a> shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.</p>
 <div class="toctree-wrapper compound">

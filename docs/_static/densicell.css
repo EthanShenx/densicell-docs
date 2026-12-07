@@ -77,6 +77,14 @@
   outline-offset: 3px;
 }
 
+.densicell-promo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-block-end: 1.25rem;
+}
+
 .bd-docs-nav .bd-sidenav + .bd-sidenav {
   margin-block-start: 1.25rem;
 }

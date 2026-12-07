@@ -8,6 +8,18 @@
 
 DensiCell is a Python toolkit for measuring how nuclei are distributed in fluorescence microscopy images. Its bundled model runs on a CPU and was trained on two-dimensional images of Hoechst-stained U2OS cells. It predicts nuclear density directly from the image. Summing that density gives an estimated count for the field without having to outline each nucleus.
 
+```{raw} html
+<section id="watch-the-promo" aria-labelledby="promo-title">
+  <h2 id="promo-title">Watch the promo</h2>
+  <video class="densicell-promo" controls playsinline preload="none"
+         width="1280" height="720" poster="_static/media/densicell-promo.jpg"
+         aria-label="30-second DensiCell product demo">
+    <source src="_static/media/densicell-promo.mp4" type="video/mp4">
+    <a href="_static/media/densicell-promo.mp4">Download the DensiCell promo</a>
+  </video>
+</section>
+```
+
 Two fields can have similar counts and very different patterns of crowding. DensiCell maps local density, measures variation across grid regions, and reports the percentage of each field above a crowding threshold. With the microscope’s pixel size, you can compare fields in nuclei per square millimetre. For experiments with several fields per well, the group tutorial shows how to give each independent replicate equal weight.
 
 To try DensiCell, follow the {doc}`quick start <quick-start>` with a bundled image. Pass its path to `dc.analyze()` and plot the result with `dc.pl.density()`. You can also explore that image step by step in your browser, from the whole-field count to side-by-side crops of two grid regions. Follow the {ref}`guided GUI analysis <guided-analysis>`.
