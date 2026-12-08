@@ -1,6 +1,8 @@
 (densicell-documentation)=
 # DensiCell – Nuclear density mapping in Python
 
+**Mapping cell density and spatial heterogeneity in microscopy images.**
+
 ```{container} launch-buttons
 [Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)
 [Open in Google Colab](https://colab.research.google.com/gist/EthanShenx/4c95b46179ea83f3022c4f7bbead7d19/densicell_demo.ipynb)
