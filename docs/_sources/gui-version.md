@@ -27,14 +27,25 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install DensiCell with its GUI extra, then launch it. For later sessions, activate the same environment and run just the second command.
+Install the GUI extra in the active environment.
 
 ```bash
 python -m pip install --upgrade "densicell[gui]"
-densicell gui
 ```
 
-Open `http://127.0.0.1:8501` in your browser and keep the terminal open while you work.
+Create a file named `local_gui.py` in the current folder with these two lines.
+
+```python
+from densicell.app import main
+
+main()
+```
+
+Open the app with Streamlit. Keep the terminal open and use the GUI at `http://127.0.0.1:8501`. For later sessions, activate the same environment and run the launch command again.
+
+```bash
+python -m streamlit run local_gui.py --server.address 127.0.0.1
+```
 
 (guided-analysis)=
 ## Guided analysis

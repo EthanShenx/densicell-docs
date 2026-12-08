@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=3a4517f3"></script>
+    <script src="_static/documentation_options.js?v=81b995ee"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -521,7 +521,7 @@
 </section>
 <section id="analyze-the-folder">
 <h2>Analyze the folder<a class="headerlink" href="#analyze-the-folder" title="Link to this heading">#</a></h2>
-<p>Pass the folder inside a list and supply the metadata CSV. The pixel dimensions convert density to nuclei/mm². Use comparable acquisition conditions and the same nuclear model, calibration, smoothing bandwidth and grid size across fields.</p>
+<p>Use the Python function <code class="docutils literal notranslate"><span class="pre">analyze_batch</span></code> to process a folder and export the results. Pass the folder inside a list and supply the metadata CSV. The pixel dimensions convert density to nuclei/mm². Use comparable acquisition conditions and the same nuclear model, calibration, smoothing bandwidth and grid size across fields.</p>
 <p>For your own data, run the setup cells, skip the simulated design and image generation, then set the two paths before running the analysis cell.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">image_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"my_experiment/images"</span><span class="p">)</span>
 <span class="n">metadata_path</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"my_experiment/metadata.csv"</span><span class="p">)</span>

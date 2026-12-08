@@ -38,6 +38,8 @@ batch
 
 ## Batch analysis and export
 
+Use `analyze_batch` to analyze folders, attach sample metadata and write a report. The {doc}`batch API <batch>` includes a runnable example.
+
 | Entry | Purpose |
 | --- | --- |
 | {py:func}`densicell.api.analyze_batch` | Analyze files or folders and write a report, figures and tables. |

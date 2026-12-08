@@ -1,6 +1,6 @@
 # Installation
 
-DensiCell runs in a Python notebook on a CPU. The package includes the trained nuclear-density model and two example microscopy images. [DensiCell on PyPI](https://pypi.org/project/densicell/)
+Use DensiCell in a Python script or notebook, or open the [hosted GUI](https://densicell-gui-version.streamlit.app/). Local analysis runs on a CPU. The package includes the trained nuclear-density model and two example microscopy images. [DensiCell on PyPI](https://pypi.org/project/densicell/)
 
 ## Install in Jupyter
 

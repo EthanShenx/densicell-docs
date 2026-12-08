@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=3a4517f3"></script>
+    <script src="_static/documentation_options.js?v=81b995ee"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -303,12 +303,20 @@
 <span class="p">.\.</span><span class="n">venv</span><span class="p">\</span><span class="n">Scripts</span><span class="p">\</span><span class="n">Activate</span><span class="p">.</span><span class="n">ps1</span>
 </pre></div>
 </div>
-<p>Install DensiCell with its GUI extra, then launch it. For later sessions, activate the same environment and run just the second command.</p>
+<p>Install the GUI extra in the active environment.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s2">"densicell[gui]"</span>
-densicell<span class="w"> </span>gui
 </pre></div>
 </div>
-<p>Open <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:8501</span></code> in your browser and keep the terminal open while you work.</p>
+<p>Create a file named <code class="docutils literal notranslate"><span class="pre">local_gui.py</span></code> in the current folder with these two lines.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">densicell.app</span><span class="w"> </span><span class="kn">import</span> <span class="n">main</span>
+
+<span class="n">main</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Open the app with Streamlit. Keep the terminal open and use the GUI at <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:8501</span></code>. For later sessions, activate the same environment and run the launch command again.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>streamlit<span class="w"> </span>run<span class="w"> </span>local_gui.py<span class="w"> </span>--server.address<span class="w"> </span><span class="m">127</span>.0.0.1
+</pre></div>
+</div>
 </section>
 <section id="guided-analysis">
 <span id="id1"></span><h2>Guided analysis<a class="headerlink" href="#guided-analysis" title="Link to this heading">#</a></h2>
