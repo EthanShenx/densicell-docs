@@ -150,7 +150,7 @@ For the shared-scale example below, restore the defaults of 64-pixel regions, 24
 Both heatmaps now span 0 to 8.7 nuclei per 10,000 pixels². B20 reaches the top of that scale. A06 peaks at 7.72, so its densest patch appears less bright.
 ```
 
-For your own batch, choose **Upload files**. The local GUI also accepts a **Local folder** and supports up to 20 images. The hosted demo accepts up to two fields per batch. Shared colours require compatible fields, including matching units, calibration, model and spatial settings. For a worked example of choosing the stain channel and calibrating a batch, see {doc}`comparing-fields`.
+For your own batch, choose **Upload files**. The local GUI also accepts a **Local folder** and supports up to 20 images. The hosted demo accepts up to two fields per batch. For larger batches, use {py:func}`densicell.api.analyze_batch` in Python. Shared colours require compatible fields, including matching units, calibration, model and spatial settings. For a worked example of choosing the stain channel and calibrating a batch, see {doc}`comparing-fields`.
 
 The default crowding rule still uses each field’s own mean. To compare the area above one numerical cutoff, choose **Shared absolute density** under **Crowding rule**.
 
