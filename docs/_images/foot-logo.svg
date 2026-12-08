@@ -1,0 +1,1220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 147.29 6.08">
+  <!-- Generator: Adobe Illustrator 29.6.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 9)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4 {
+        fill: none;
+      }
+
+      .st5 {
+        fill: #f1af3e;
+      }
+
+      .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62, .st63, .st64, .st65, .st66, .st67, .st68, .st69, .st70, .st71, .st72, .st73, .st74, .st75, .st76, .st77, .st78, .st79, .st2, .st80, .st81, .st82, .st83, .st84, .st85, .st86, .st87, .st88, .st89, .st90, .st91, .st92, .st93, .st94, .st95, .st96, .st97, .st98, .st99, .st100, .st101, .st102, .st103, .st104, .st105, .st106, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st114, .st115, .st116, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st3, .st125, .st126, .st127, .st128, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st137, .st138, .st139, .st140, .st141, .st142, .st143, .st144, .st145, .st146, .st147, .st4, .st148, .st149, .st150, .st151, .st152, .st153, .st154, .st155, .st156, .st157, .st158, .st159, .st160, .st161, .st162, .st163, .st164, .st165, .st166, .st167, .st168, .st169, .st170, .st171, .st172 {
+        stroke-miterlimit: 10;
+      }
+
+      .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62, .st63, .st64, .st65, .st66, .st67, .st68, .st69, .st70, .st71, .st72, .st73, .st74, .st75, .st76, .st77, .st78, .st79, .st2, .st80, .st81, .st82, .st83, .st84, .st85, .st86, .st87, .st88, .st89, .st90, .st91, .st92, .st93, .st94, .st95, .st96, .st97, .st98, .st99, .st100, .st101, .st102, .st103, .st104, .st105, .st106, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st114, .st115, .st116, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st125, .st126, .st127, .st128, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st137, .st138, .st139, .st140, .st141, .st142, .st143, .st144, .st145, .st146, .st147, .st148, .st149, .st150, .st151, .st152, .st153, .st154, .st155, .st156, .st157, .st158, .st159, .st160, .st161, .st162, .st163, .st164, .st165, .st166, .st167, .st168, .st169, .st170, .st171, .st172 {
+        stroke: #fff;
+      }
+
+      .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62, .st63, .st64, .st65, .st66, .st67, .st68, .st69, .st70, .st71, .st73, .st74, .st75, .st76, .st77, .st78, .st79, .st2, .st80, .st81, .st82, .st83, .st84, .st85, .st86, .st87, .st88, .st89, .st90, .st91, .st92, .st93, .st94, .st95, .st96, .st97, .st98, .st99, .st100, .st101, .st102, .st103, .st104, .st105, .st106, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st114, .st115, .st116, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st3, .st125, .st126, .st127, .st128, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st137, .st138, .st139, .st140, .st141, .st142, .st143, .st144, .st145, .st146, .st147, .st148, .st149, .st150, .st151, .st152, .st153, .st154, .st155, .st156, .st157, .st158, .st159, .st160, .st161, .st162, .st163, .st164, .st165, .st166, .st167, .st168, .st169, .st170, .st171, .st172 {
+        stroke-width: .04px;
+      }
+
+      .st6 {
+        fill: #f4c545;
+      }
+
+      .st7 {
+        fill: #f2ba41;
+      }
+
+      .st8 {
+        fill: #69cef7;
+      }
+
+      .st9 {
+        fill: #f2b741;
+      }
+
+      .st10 {
+        fill: #5dbef8;
+      }
+
+      .st11 {
+        fill: #e9692d;
+      }
+
+      .st12 {
+        fill: #f4c846;
+      }
+
+      .st13 {
+        fill: #4794f4;
+      }
+
+      .st14 {
+        fill: #aef6be;
+      }
+
+      .st15 {
+        fill: #e14023;
+      }
+
+      .st16 {
+        fill: #e03f22;
+      }
+
+      .st17 {
+        fill: #f4c746;
+      }
+
+      .st18 {
+        fill: #90f0dc;
+      }
+
+      .st19 {
+        fill: #7ce5ee;
+      }
+
+      .st20 {
+        fill: #dd371f;
+      }
+
+      .st21 {
+        fill: #dbf892;
+      }
+
+      .st22 {
+        fill: #95f1d7;
+      }
+
+      .st23 {
+        fill: #ed9537;
+      }
+
+      .st24 {
+        fill: #f8ea54;
+      }
+
+      .st25 {
+        fill: #e54927;
+      }
+
+      .st26 {
+        fill: #7ae4ef;
+      }
+
+      .st27 {
+        fill: #d82b1b;
+      }
+
+      .st28 {
+        fill: #64c6f7;
+      }
+
+      .st29 {
+        fill: #b9f6b3;
+      }
+
+      .st30 {
+        fill: #e9f780;
+      }
+
+      .st31 {
+        fill: #4693f4;
+      }
+
+      .st32 {
+        fill: #ec8734;
+      }
+
+      .st33 {
+        fill: #d9f894;
+      }
+
+      .st34 {
+        fill: #83ece7;
+      }
+
+      .st35 {
+        fill: #e44626;
+      }
+
+      .st36 {
+        fill: #3c86f3;
+      }
+
+      .st37 {
+        fill: #e75c2a;
+      }
+
+      .st38 {
+        fill: #ebf67b;
+      }
+
+      .st39 {
+        fill: #b8f6b4;
+      }
+
+      .st40 {
+        fill: #f1f069;
+      }
+
+      .st41 {
+        fill: #db331e;
+      }
+
+      .st1 {
+        stroke: url(#linear-gradient);
+        stroke-width: .24px;
+      }
+
+      .st42 {
+        fill: #dd381f;
+      }
+
+      .st43 {
+        fill: #4a98f5;
+      }
+
+      .st44 {
+        fill: #5cbbf8;
+      }
+
+      .st45 {
+        fill: #6fd7f6;
+      }
+
+      .st46 {
+        fill: #f8ea53;
+      }
+
+      .st47 {
+        fill: #c6f7a6;
+      }
+
+      .st48 {
+        fill: #60c1f8;
+      }
+
+      .st49 {
+        fill: #ea732f;
+      }
+
+      .st50 {
+        fill: #aaf5c2;
+      }
+
+      .st51 {
+        fill: #b5f6b7;
+      }
+
+      .st52 {
+        fill: #eff370;
+      }
+
+      .st53 {
+        fill: #68ccf7;
+      }
+
+      .st54 {
+        fill: #f7db4d;
+      }
+
+      .st55 {
+        fill: #c1f7aa;
+      }
+
+      .st56 {
+        fill: #4997f5;
+      }
+
+      .st57 {
+        fill: #6dd4f6;
+      }
+
+      .st58 {
+        fill: #df3d22;
+      }
+
+      .st59 {
+        fill: #e1f98b;
+      }
+
+      .st60 {
+        fill: #a4f5c7;
+      }
+
+      .st61 {
+        fill: #ee9738;
+      }
+
+      .st62 {
+        fill: #96f1d6;
+      }
+
+      .st63 {
+        fill: #f5cb47;
+      }
+
+      .st64 {
+        fill: #b7f6b5;
+      }
+
+      .st65 {
+        fill: #50a2f6;
+      }
+
+      .st66 {
+        fill: #6bd0f6;
+      }
+
+      .st67 {
+        fill: #e44826;
+      }
+
+      .st68 {
+        fill: #e1f98c;
+      }
+
+      .st69 {
+        fill: #59b4f7;
+      }
+
+      .st70 {
+        fill: #4895f5;
+      }
+
+      .st71 {
+        fill: #92f0da;
+      }
+
+      .st72 {
+        fill: #fff;
+        stroke-width: .28px;
+      }
+
+      .st73 {
+        fill: #f0a73c;
+      }
+
+      .st173 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st74 {
+        fill: #f4ee5f;
+      }
+
+      .st75 {
+        fill: #f0a63c;
+      }
+
+      .st76 {
+        fill: #81eae9;
+      }
+
+      .st77 {
+        fill: #7fe8eb;
+      }
+
+      .st78 {
+        fill: #ea7930;
+      }
+
+      .st79 {
+        fill: #66caf7;
+      }
+
+      .st80 {
+        fill: #a6f5c5;
+      }
+
+      .st81 {
+        fill: #eb8032;
+      }
+
+      .st82 {
+        fill: #f6ec5a;
+      }
+
+      .st83 {
+        fill: #53a8f6;
+      }
+
+      .st84 {
+        fill: #87eee4;
+      }
+
+      .st85 {
+        fill: #d8f895;
+      }
+
+      .st86 {
+        fill: #87eee3;
+      }
+
+      .st87 {
+        fill: #e96a2d;
+      }
+
+      .st88 {
+        fill: #56adf7;
+      }
+
+      .st89 {
+        fill: #e4f988;
+      }
+
+      .st90 {
+        fill: #f3ef63;
+      }
+
+      .st91 {
+        fill: #8defdf;
+      }
+
+      .st92 {
+        fill: #db331d;
+      }
+
+      .st93 {
+        fill: #7de6ed;
+      }
+
+      .st94 {
+        fill: #a8f5c4;
+      }
+
+      .st95 {
+        fill: #91f0db;
+      }
+
+      .st96 {
+        fill: #69cff7;
+      }
+
+      .st97 {
+        fill: #e3f989;
+      }
+
+      .st98 {
+        fill: #e75d2a;
+      }
+
+      .st99 {
+        fill: #f8e650;
+      }
+
+      .st100 {
+        fill: #f4c645;
+      }
+
+      .st101 {
+        fill: #f7df4e;
+      }
+
+      .st102 {
+        fill: #f2b941;
+      }
+
+      .st103 {
+        fill: #df3c21;
+      }
+
+      .st104 {
+        fill: #57b0f7;
+      }
+
+      .st105 {
+        fill: #f1aa3d;
+      }
+
+      .st106 {
+        fill: #b3f6b9;
+      }
+
+      .st107 {
+        fill: #e96d2e;
+      }
+
+      .st108 {
+        fill: #4fa0f6;
+      }
+
+      .st109 {
+        fill: #5bb9f8;
+      }
+
+      .st110 {
+        fill: #e8642c;
+      }
+
+      .st111 {
+        fill: #99f2d3;
+      }
+
+      .st112 {
+        fill: #e03e22;
+      }
+
+      .st113 {
+        fill: #d52218;
+      }
+
+      .st114 {
+        fill: #62c5f7;
+      }
+
+      .st115 {
+        fill: #eb8333;
+      }
+
+      .st116 {
+        fill: #52a5f6;
+      }
+
+      .st117 {
+        fill: #e24324;
+      }
+
+      .st118 {
+        fill: #e54b27;
+      }
+
+      .st119 {
+        fill: #84ede6;
+      }
+
+      .st120 {
+        fill: #f6d249;
+      }
+
+      .st121 {
+        fill: #8befe0;
+      }
+
+      .st122 {
+        fill: #9bf3d1;
+      }
+
+      .st123 {
+        fill: #e7f984;
+      }
+
+      .st124 {
+        fill: #a5f5c6;
+      }
+
+      .st3 {
+        stroke: #b8b8b8;
+      }
+
+      .st125 {
+        fill: #eef372;
+      }
+
+      .st126 {
+        fill: #e75629;
+      }
+
+      .st127 {
+        fill: #da301d;
+      }
+
+      .st128 {
+        fill: #b0f6bc;
+      }
+
+      .st129 {
+        fill: #e75b2a;
+      }
+
+      .st130 {
+        fill: #ea7730;
+      }
+
+      .st131 {
+        fill: #f2f067;
+      }
+
+      .st132 {
+        fill: #da2f1c;
+      }
+
+      .st133 {
+        fill: #f6d94c;
+      }
+
+      .st134 {
+        fill: #c2f7aa;
+      }
+
+      .st135 {
+        fill: #d92e1c;
+      }
+
+      .st136 {
+        fill: #c2f7a9;
+      }
+
+      .st137 {
+        fill: #86eee4;
+      }
+
+      .st138 {
+        fill: #ec8d35;
+      }
+
+      .st139 {
+        fill: #eb7e31;
+      }
+
+      .st140 {
+        fill: #ecf579;
+      }
+
+      .st141 {
+        fill: #cef89e;
+      }
+
+      .st142 {
+        fill: #e9f77f;
+      }
+
+      .st143 {
+        fill: #54a9f6;
+      }
+
+      .st144 {
+        fill: #72dcf5;
+      }
+
+      .st145 {
+        fill: #71daf5;
+      }
+
+      .st146 {
+        fill: #a1f4ca;
+      }
+
+      .st147 {
+        fill: #d7281a;
+      }
+
+      .st4 {
+        stroke: #231f20;
+        stroke-width: .05px;
+      }
+
+      .st148 {
+        fill: #9ef3ce;
+      }
+
+      .st149 {
+        fill: #cff89d;
+      }
+
+      .st150 {
+        fill: #77e1f2;
+      }
+
+      .st151 {
+        fill: #bef7ae;
+      }
+
+      .st152 {
+        fill: #d7f896;
+      }
+
+      .st153 {
+        fill: #f7dc4d;
+      }
+
+      .st154 {
+        fill: #75dff4;
+      }
+
+      .st155 {
+        fill: #da311d;
+      }
+
+      .st156 {
+        fill: #ef9c39;
+      }
+
+      .st157 {
+        fill: #d82c1b;
+      }
+
+      .st158 {
+        fill: #cdf89f;
+      }
+
+      .st159 {
+        fill: #74dff4;
+      }
+
+      .st160 {
+        fill: #cef89f;
+      }
+
+      .st161 {
+        fill: #7ee8ec;
+      }
+
+      .st162 {
+        fill: #62c4f7;
+      }
+
+      .st163 {
+        fill: #bdf7af;
+      }
+
+      .st164 {
+        fill: #ed9437;
+      }
+
+      .st165 {
+        fill: #79e3f0;
+      }
+
+      .st166 {
+        fill: #a0f4cb;
+      }
+
+      .st167 {
+        fill: #c4f7a7;
+      }
+
+      .st168 {
+        fill: #ee9638;
+      }
+
+      .st169 {
+        fill: #6cd3f6;
+      }
+
+      .st170 {
+        fill: #7ce6ed;
+      }
+
+      .st174 {
+        clip-path: url(#clippath);
+      }
+
+      .st171 {
+        fill: #f6d74b;
+      }
+
+      .st172 {
+        fill: #bbf6b1;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="5.54" y1="3.16" x2="141.75" y2="3.16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#231f20"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <path class="st0" d="M60.34,1v3.54c0,.06.04.1.1.1h3.17c.62,0,1.1-.45,1.1-1.05v-1.66c0-.62-.49-1.06-1.14-1.06h-3.11c-.07,0-.12.06-.12.12h0ZM61.61,1.98h1.66c.1,0,.17.07.17.17v1.21c0,.1-.08.19-.18.19h-1.64v-1.57ZM65.9,1.86c-.51,0-.88.35-.88.83v1.09c0,.51.43.88.9.88h2.25c.06,0,.11-.04.11-.11v-.64c0-.06-.05-.1-.11-.1h-1.99c-.1,0-.1-.2-.02-.2h1.45c.44,0,.72-.26.72-.64v-.3c0-.44-.39-.8-.84-.8h-1.59.01s0,0,0,0h0ZM66.2,2.68h.96c.1,0,.1.19.02.19h-1.03c-.06,0-.04-.19.06-.19,0,0,0,0,0,0ZM68.68,1.98v2.58c0,.05.04.09.09.09h.89c.05,0,.09-.04.09-.09v-1.72c0-.08.06-.14.14-.14h.86c.09,0,.17.07.17.16v1.69c0,.06.04.1.1.1h.9c.05,0,.1-.04.1-.1v-1.85c0-.48-.38-.84-.88-.84h-2.35c-.06,0-.11.05-.11.11h0,0ZM73.15,1.86c-.54,0-.9.34-.9.79v.22c0,.47.36.74.83.74h1.31c.12,0,.11.19,0,.19h-2.03c-.06,0-.1.04-.1.1v.65c0,.06.04.1.1.1h2.24c.56,0,.97-.37.97-.81v-.22c0-.47-.4-.73-.85-.73h-1.28c-.12,0-.11-.19,0-.19h1.94c.06,0,.1-.04.1-.1v-.62c0-.06-.04-.11-.11-.11h-2.22ZM75.93,1.86h.76c.09,0,.16.07.16.16v2.46c0,.09-.07.16-.16.16h-.76c-.09,0-.16-.07-.16-.16v-2.46c0-.09.07-.16.16-.16ZM75.98.89h.65c.12,0,.21.09.21.21v.32c0,.12-.09.21-.21.21h-.65c-.12,0-.21-.1-.21-.21v-.32c0-.12.09-.21.21-.21ZM78.19.89c-.65,0-1.1.43-1.1,1.05v1.64c0,.63.48,1.08,1.11,1.08h2.46c.06,0,.11-.04.11-.11v-.87c0-.06-.04-.11-.1-.11h-2.14c-.11,0-.18-.08-.18-.18v-1.21c0-.11.07-.19.18-.19h2.14c.06,0,.11-.04.11-.11v-.86c0-.07-.05-.12-.11-.12h-2.48ZM81.84,1.86c-.52,0-.87.37-.87.81v1.09c0,.51.42.88.89.88h2.28c.06,0,.1-.04.1-.1v-.64c0-.06-.04-.1-.1-.1h-2c-.11,0-.11-.2-.01-.2h1.45c.43,0,.71-.24.71-.62v-.32c0-.45-.39-.8-.83-.8h-1.62,0s0,0,0,0h0ZM82.16,2.68h.99c.1,0,.09.2.02.2h-1.08c-.07,0-.04-.2.07-.2ZM84.68.89h.77c.09,0,.16.07.16.16v3.44c0,.09-.07.16-.16.16h-.77c-.09,0-.16-.07-.16-.16V1.05c0-.09.07-.16.16-.16ZM86.01.89h.79c.09,0,.18.08.18.18v3.41c0,.09-.08.18-.18.18h-.79c-.09,0-.18-.08-.18-.18V1.06c0-.09.08-.18.18-.18Z"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st0" x="59.46" y=".65" width="28.27" height="4.24"/>
+    </clipPath>
+  </defs>
+  <line class="st1" x1="5.54" y1="3.16" x2="141.75" y2="3.16"/>
+  <rect class="st72" x="58.1" y="1.12" width="31.08" height="4.07"/>
+  <g class="st174">
+    <g>
+      <g class="st173">
+        <g>
+          <rect class="st36" x="59.46" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y="4.18" width=".71" height=".71"/>
+          <rect class="st70" x="60.18" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y="4.18" width=".71" height=".71"/>
+          <rect class="st116" x="60.88" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y="4.18" width=".71" height=".71"/>
+          <rect class="st69" x="61.58" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y="4.18" width=".71" height=".71"/>
+          <rect class="st48" x="62.3" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y="4.18" width=".71" height=".71"/>
+          <rect class="st79" x="63" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="63" y="4.18" width=".71" height=".71"/>
+          <rect class="st169" x="63.7" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y="4.18" width=".71" height=".71"/>
+          <rect class="st144" x="64.42" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y="4.18" width=".71" height=".71"/>
+          <rect class="st150" x="65.12" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y="4.18" width=".71" height=".71"/>
+          <rect class="st170" x="65.82" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y="4.18" width=".71" height=".71"/>
+          <rect class="st76" x="66.54" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y="4.18" width=".71" height=".71"/>
+          <rect class="st84" x="67.24" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y="4.18" width=".71" height=".71"/>
+          <rect class="st95" x="67.94" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y="4.18" width=".71" height=".71"/>
+          <rect class="st111" x="68.66" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y="4.18" width=".71" height=".71"/>
+          <rect class="st146" x="69.36" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y="4.18" width=".71" height=".71"/>
+          <rect class="st50" x="70.07" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y="4.18" width=".71" height=".71"/>
+          <rect class="st106" x="70.78" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y="4.18" width=".71" height=".71"/>
+          <rect class="st172" x="71.48" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y="4.18" width=".71" height=".71"/>
+          <rect class="st136" x="72.19" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y="4.18" width=".71" height=".71"/>
+          <rect class="st158" x="72.9" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y="4.18" width=".71" height=".71"/>
+          <rect class="st152" x="73.6" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y="4.18" width=".71" height=".71"/>
+          <rect class="st68" x="74.31" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y="4.18" width=".71" height=".71"/>
+          <rect class="st30" x="75.02" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y="4.18" width=".71" height=".71"/>
+          <rect class="st125" x="75.72" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y="4.18" width=".71" height=".71"/>
+          <rect class="st90" x="76.43" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y="4.18" width=".71" height=".71"/>
+          <rect class="st24" x="77.14" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y="4.18" width=".71" height=".71"/>
+          <rect class="st101" x="77.84" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y="4.18" width=".71" height=".71"/>
+          <rect class="st120" x="78.55" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y="4.18" width=".71" height=".71"/>
+          <rect class="st100" x="79.26" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y="4.18" width=".71" height=".71"/>
+          <rect class="st102" x="79.96" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y="4.18" width=".71" height=".71"/>
+          <rect class="st105" x="80.67" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y="4.18" width=".71" height=".71"/>
+          <rect class="st156" x="81.38" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y="4.18" width=".71" height=".71"/>
+          <rect class="st138" x="82.08" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y="4.18" width=".71" height=".71"/>
+          <rect class="st139" x="82.79" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y="4.18" width=".71" height=".71"/>
+          <rect class="st107" x="83.5" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y="4.18" width=".71" height=".71"/>
+          <rect class="st37" x="84.21" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y="4.18" width=".71" height=".71"/>
+          <rect class="st25" x="84.91" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y="4.18" width=".71" height=".71"/>
+          <rect class="st15" x="85.62" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y="4.18" width=".71" height=".71"/>
+          <rect class="st20" x="86.33" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y="4.18" width=".71" height=".71"/>
+          <rect class="st157" x="87.03" y="4.18" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y="4.18" width=".71" height=".71"/>
+          <rect class="st36" x="59.46" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y="3.48" width=".71" height=".71"/>
+          <rect class="st56" x="60.18" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y="3.48" width=".71" height=".71"/>
+          <rect class="st83" x="60.88" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y="3.48" width=".71" height=".71"/>
+          <rect class="st109" x="61.58" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y="3.48" width=".71" height=".71"/>
+          <rect class="st114" x="62.3" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y="3.48" width=".71" height=".71"/>
+          <rect class="st8" x="63" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="63" y="3.48" width=".71" height=".71"/>
+          <rect class="st45" x="63.7" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y="3.48" width=".71" height=".71"/>
+          <rect class="st154" x="64.42" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y="3.48" width=".71" height=".71"/>
+          <rect class="st26" x="65.12" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y="3.48" width=".71" height=".71"/>
+          <rect class="st77" x="65.82" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y="3.48" width=".71" height=".71"/>
+          <rect class="st119" x="66.54" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y="3.48" width=".71" height=".71"/>
+          <rect class="st91" x="67.24" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y="3.48" width=".71" height=".71"/>
+          <rect class="st62" x="67.94" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y="3.48" width=".71" height=".71"/>
+          <rect class="st148" x="68.66" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y="3.48" width=".71" height=".71"/>
+          <rect class="st124" x="69.36" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y="3.48" width=".71" height=".71"/>
+          <rect class="st14" x="70.07" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y="3.48" width=".71" height=".71"/>
+          <rect class="st51" x="70.78" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y="3.48" width=".71" height=".71"/>
+          <rect class="st163" x="71.48" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y="3.48" width=".71" height=".71"/>
+          <rect class="st167" x="72.19" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y="3.48" width=".71" height=".71"/>
+          <rect class="st141" x="72.9" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y="3.48" width=".71" height=".71"/>
+          <rect class="st85" x="73.6" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y="3.48" width=".71" height=".71"/>
+          <rect class="st59" x="74.31" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y="3.48" width=".71" height=".71"/>
+          <rect class="st142" x="75.02" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y="3.48" width=".71" height=".71"/>
+          <rect class="st52" x="75.72" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y="3.48" width=".71" height=".71"/>
+          <rect class="st74" x="76.43" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y="3.48" width=".71" height=".71"/>
+          <rect class="st99" x="77.14" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y="3.48" width=".71" height=".71"/>
+          <rect class="st171" x="77.84" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y="3.48" width=".71" height=".71"/>
+          <rect class="st12" x="78.55" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y="3.48" width=".71" height=".71"/>
+          <rect class="st9" x="79.26" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y="3.48" width=".71" height=".71"/>
+          <rect class="st75" x="79.96" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y="3.48" width=".71" height=".71"/>
+          <rect class="st168" x="80.67" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y="3.48" width=".71" height=".71"/>
+          <rect class="st32" x="81.38" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y="3.48" width=".71" height=".71"/>
+          <rect class="st130" x="82.08" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y="3.48" width=".71" height=".71"/>
+          <rect class="st11" x="82.79" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y="3.48" width=".71" height=".71"/>
+          <rect class="st129" x="83.5" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y="3.48" width=".71" height=".71"/>
+          <rect class="st118" x="84.21" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y="3.48" width=".71" height=".71"/>
+          <rect class="st117" x="84.91" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y="3.48" width=".71" height=".71"/>
+          <rect class="st103" x="85.62" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y="3.48" width=".71" height=".71"/>
+          <rect class="st41" x="86.33" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y="3.48" width=".71" height=".71"/>
+          <rect class="st147" x="87.03" y="3.48" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y="3.48" width=".71" height=".71"/>
+          <rect class="st36" x="59.46" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y="2.77" width=".71" height=".71"/>
+          <rect class="st31" x="60.18" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y="2.77" width=".71" height=".71"/>
+          <rect class="st108" x="60.88" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y="2.77" width=".71" height=".71"/>
+          <rect class="st88" x="61.58" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y="2.77" width=".71" height=".71"/>
+          <rect class="st44" x="62.3" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y="2.77" width=".71" height=".71"/>
+          <rect class="st162" x="63" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="63" y="2.77" width=".71" height=".71"/>
+          <rect class="st53" x="63.7" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y="2.77" width=".71" height=".71"/>
+          <rect class="st57" x="64.42" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y="2.77" width=".71" height=".71"/>
+          <rect class="st144" x="65.12" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y="2.77" width=".71" height=".71"/>
+          <rect class="st150" x="65.82" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y="2.77" width=".71" height=".71"/>
+          <rect class="st93" x="66.54" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y="2.77" width=".71" height=".71"/>
+          <rect class="st76" x="67.24" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y="2.77" width=".71" height=".71"/>
+          <rect class="st86" x="67.94" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y="2.77" width=".71" height=".71"/>
+          <rect class="st71" x="68.66" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y="2.77" width=".71" height=".71"/>
+          <rect class="st122" x="69.36" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y="2.77" width=".71" height=".71"/>
+          <rect class="st60" x="70.07" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y="2.77" width=".71" height=".71"/>
+          <rect class="st14" x="70.78" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y="2.77" width=".71" height=".71"/>
+          <rect class="st39" x="71.48" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y="2.77" width=".71" height=".71"/>
+          <rect class="st55" x="72.19" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y="2.77" width=".71" height=".71"/>
+          <rect class="st160" x="72.9" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y="2.77" width=".71" height=".71"/>
+          <rect class="st21" x="73.6" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y="2.77" width=".71" height=".71"/>
+          <rect class="st123" x="74.31" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y="2.77" width=".71" height=".71"/>
+          <rect class="st52" x="75.02" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y="2.77" width=".71" height=".71"/>
+          <rect class="st82" x="75.72" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y="2.77" width=".71" height=".71"/>
+          <rect class="st153" x="76.43" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y="2.77" width=".71" height=".71"/>
+          <rect class="st17" x="77.14" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y="2.77" width=".71" height=".71"/>
+          <rect class="st5" x="77.84" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y="2.77" width=".71" height=".71"/>
+          <rect class="st164" x="78.55" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y="2.77" width=".71" height=".71"/>
+          <rect class="st78" x="79.26" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y="2.77" width=".71" height=".71"/>
+          <rect class="st98" x="79.96" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y="2.77" width=".71" height=".71"/>
+          <rect class="st35" x="80.67" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y="2.77" width=".71" height=".71"/>
+          <rect class="st58" x="81.38" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y="2.77" width=".71" height=".71"/>
+          <rect class="st20" x="82.08" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y="2.77" width=".71" height=".71"/>
+          <rect class="st92" x="82.79" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y="2.77" width=".71" height=".71"/>
+          <rect class="st127" x="83.5" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y="2.77" width=".71" height=".71"/>
+          <rect class="st132" x="84.21" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y="2.77" width=".71" height=".71"/>
+          <rect class="st135" x="84.91" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y="2.77" width=".71" height=".71"/>
+          <rect class="st27" x="85.62" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y="2.77" width=".71" height=".71"/>
+          <rect class="st147" x="86.33" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y="2.77" width=".71" height=".71"/>
+          <rect class="st113" x="87.03" y="2.77" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y="2.77" width=".71" height=".71"/>
+          <rect class="st36" x="59.46" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y="2.06" width=".71" height=".71"/>
+          <rect class="st43" x="60.18" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y="2.06" width=".71" height=".71"/>
+          <rect class="st143" x="60.88" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y="2.06" width=".71" height=".71"/>
+          <rect class="st44" x="61.58" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y="2.06" width=".71" height=".71"/>
+          <rect class="st28" x="62.3" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y="2.06" width=".71" height=".71"/>
+          <rect class="st66" x="63" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="63" y="2.06" width=".71" height=".71"/>
+          <rect class="st145" x="63.7" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y="2.06" width=".71" height=".71"/>
+          <rect class="st150" x="64.42" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y="2.06" width=".71" height=".71"/>
+          <rect class="st19" x="65.12" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y="2.06" width=".71" height=".71"/>
+          <rect class="st76" x="65.82" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y="2.06" width=".71" height=".71"/>
+          <rect class="st137" x="66.54" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y="2.06" width=".71" height=".71"/>
+          <rect class="st18" x="67.24" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y="2.06" width=".71" height=".71"/>
+          <rect class="st111" x="67.94" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y="2.06" width=".71" height=".71"/>
+          <rect class="st166" x="68.66" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y="2.06" width=".71" height=".71"/>
+          <rect class="st94" x="69.36" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y="2.06" width=".71" height=".71"/>
+          <rect class="st128" x="70.07" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y="2.06" width=".71" height=".71"/>
+          <rect class="st64" x="70.78" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y="2.06" width=".71" height=".71"/>
+          <rect class="st151" x="71.48" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y="2.06" width=".71" height=".71"/>
+          <rect class="st47" x="72.19" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y="2.06" width=".71" height=".71"/>
+          <rect class="st149" x="72.9" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y="2.06" width=".71" height=".71"/>
+          <rect class="st33" x="73.6" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y="2.06" width=".71" height=".71"/>
+          <rect class="st97" x="74.31" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y="2.06" width=".71" height=".71"/>
+          <rect class="st38" x="75.02" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y="2.06" width=".71" height=".71"/>
+          <rect class="st40" x="75.72" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y="2.06" width=".71" height=".71"/>
+          <rect class="st46" x="76.43" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y="2.06" width=".71" height=".71"/>
+          <rect class="st133" x="77.14" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y="2.06" width=".71" height=".71"/>
+          <rect class="st6" x="77.84" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y="2.06" width=".71" height=".71"/>
+          <rect class="st5" x="78.55" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y="2.06" width=".71" height=".71"/>
+          <rect class="st61" x="79.26" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y="2.06" width=".71" height=".71"/>
+          <rect class="st81" x="79.96" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y="2.06" width=".71" height=".71"/>
+          <rect class="st87" x="80.67" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y="2.06" width=".71" height=".71"/>
+          <rect class="st126" x="81.38" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y="2.06" width=".71" height=".71"/>
+          <rect class="st67" x="82.08" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y="2.06" width=".71" height=".71"/>
+          <rect class="st117" x="82.79" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y="2.06" width=".71" height=".71"/>
+          <rect class="st16" x="83.5" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y="2.06" width=".71" height=".71"/>
+          <rect class="st103" x="84.21" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y="2.06" width=".71" height=".71"/>
+          <rect class="st42" x="84.91" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y="2.06" width=".71" height=".71"/>
+          <rect class="st92" x="85.62" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y="2.06" width=".71" height=".71"/>
+          <rect class="st157" x="86.33" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y="2.06" width=".71" height=".71"/>
+          <rect class="st113" x="87.03" y="2.06" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y="2.06" width=".71" height=".71"/>
+          <rect class="st36" x="59.46" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y="1.36" width=".71" height=".71"/>
+          <rect class="st13" x="60.18" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y="1.36" width=".71" height=".71"/>
+          <rect class="st65" x="60.88" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y="1.36" width=".71" height=".71"/>
+          <rect class="st104" x="61.58" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y="1.36" width=".71" height=".71"/>
+          <rect class="st10" x="62.3" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y="1.36" width=".71" height=".71"/>
+          <rect class="st28" x="63" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="63" y="1.36" width=".71" height=".71"/>
+          <rect class="st96" x="63.7" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y="1.36" width=".71" height=".71"/>
+          <rect class="st45" x="64.42" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y="1.36" width=".71" height=".71"/>
+          <rect class="st159" x="65.12" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y="1.36" width=".71" height=".71"/>
+          <rect class="st165" x="65.82" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y="1.36" width=".71" height=".71"/>
+          <rect class="st161" x="66.54" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y="1.36" width=".71" height=".71"/>
+          <rect class="st34" x="67.24" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y="1.36" width=".71" height=".71"/>
+          <rect class="st121" x="67.94" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y="1.36" width=".71" height=".71"/>
+          <rect class="st22" x="68.66" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y="1.36" width=".71" height=".71"/>
+          <rect class="st148" x="69.36" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y="1.36" width=".71" height=".71"/>
+          <rect class="st80" x="70.07" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y="1.36" width=".71" height=".71"/>
+          <rect class="st128" x="70.78" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y="1.36" width=".71" height=".71"/>
+          <rect class="st29" x="71.48" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y="1.36" width=".71" height=".71"/>
+          <rect class="st134" x="72.19" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y="1.36" width=".71" height=".71"/>
+          <rect class="st158" x="72.9" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y="1.36" width=".71" height=".71"/>
+          <rect class="st33" x="73.6" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y="1.36" width=".71" height=".71"/>
+          <rect class="st89" x="74.31" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y="1.36" width=".71" height=".71"/>
+          <rect class="st140" x="75.02" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y="1.36" width=".71" height=".71"/>
+          <rect class="st131" x="75.72" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y="1.36" width=".71" height=".71"/>
+          <rect class="st46" x="76.43" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y="1.36" width=".71" height=".71"/>
+          <rect class="st54" x="77.14" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y="1.36" width=".71" height=".71"/>
+          <rect class="st63" x="77.84" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y="1.36" width=".71" height=".71"/>
+          <rect class="st7" x="78.55" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y="1.36" width=".71" height=".71"/>
+          <rect class="st73" x="79.26" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y="1.36" width=".71" height=".71"/>
+          <rect class="st23" x="79.96" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y="1.36" width=".71" height=".71"/>
+          <rect class="st115" x="80.67" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y="1.36" width=".71" height=".71"/>
+          <rect class="st49" x="81.38" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y="1.36" width=".71" height=".71"/>
+          <rect class="st110" x="82.08" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y="1.36" width=".71" height=".71"/>
+          <rect class="st126" x="82.79" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y="1.36" width=".71" height=".71"/>
+          <rect class="st25" x="83.5" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y="1.36" width=".71" height=".71"/>
+          <rect class="st117" x="84.21" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y="1.36" width=".71" height=".71"/>
+          <rect class="st112" x="84.91" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y="1.36" width=".71" height=".71"/>
+          <rect class="st42" x="85.62" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y="1.36" width=".71" height=".71"/>
+          <rect class="st155" x="86.33" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y="1.36" width=".71" height=".71"/>
+          <rect class="st147" x="87.03" y="1.36" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y="1.36" width=".71" height=".71"/>
+          <rect class="st36" x="59.46" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="59.46" y=".65" width=".71" height=".71"/>
+          <rect class="st70" x="60.18" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="60.18" y=".65" width=".71" height=".71"/>
+          <rect class="st116" x="60.88" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="60.88" y=".65" width=".71" height=".71"/>
+          <rect class="st69" x="61.58" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="61.58" y=".65" width=".71" height=".71"/>
+          <rect class="st48" x="62.3" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="62.3" y=".65" width=".71" height=".71"/>
+          <rect class="st79" x="63" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="63" y=".65" width=".71" height=".71"/>
+          <rect class="st169" x="63.7" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="63.7" y=".65" width=".71" height=".71"/>
+          <rect class="st144" x="64.42" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="64.42" y=".65" width=".71" height=".71"/>
+          <rect class="st150" x="65.12" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="65.12" y=".65" width=".71" height=".71"/>
+          <rect class="st170" x="65.82" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="65.82" y=".65" width=".71" height=".71"/>
+          <rect class="st76" x="66.54" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="66.54" y=".65" width=".71" height=".71"/>
+          <rect class="st84" x="67.24" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="67.24" y=".65" width=".71" height=".71"/>
+          <rect class="st95" x="67.94" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="67.94" y=".65" width=".71" height=".71"/>
+          <rect class="st111" x="68.66" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="68.66" y=".65" width=".71" height=".71"/>
+          <rect class="st146" x="69.36" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="69.36" y=".65" width=".71" height=".71"/>
+          <rect class="st50" x="70.07" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="70.07" y=".65" width=".71" height=".71"/>
+          <rect class="st106" x="70.78" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="70.78" y=".65" width=".71" height=".71"/>
+          <rect class="st172" x="71.48" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="71.48" y=".65" width=".71" height=".71"/>
+          <rect class="st136" x="72.19" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="72.19" y=".65" width=".71" height=".71"/>
+          <rect class="st158" x="72.9" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="72.9" y=".65" width=".71" height=".71"/>
+          <rect class="st152" x="73.6" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="73.6" y=".65" width=".71" height=".71"/>
+          <rect class="st68" x="74.31" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="74.31" y=".65" width=".71" height=".71"/>
+          <rect class="st30" x="75.02" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="75.02" y=".65" width=".71" height=".71"/>
+          <rect class="st125" x="75.72" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="75.72" y=".65" width=".71" height=".71"/>
+          <rect class="st90" x="76.43" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="76.43" y=".65" width=".71" height=".71"/>
+          <rect class="st24" x="77.14" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="77.14" y=".65" width=".71" height=".71"/>
+          <rect class="st101" x="77.84" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="77.84" y=".65" width=".71" height=".71"/>
+          <rect class="st120" x="78.55" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="78.55" y=".65" width=".71" height=".71"/>
+          <rect class="st100" x="79.26" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="79.26" y=".65" width=".71" height=".71"/>
+          <rect class="st102" x="79.96" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="79.96" y=".65" width=".71" height=".71"/>
+          <rect class="st105" x="80.67" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="80.67" y=".65" width=".71" height=".71"/>
+          <rect class="st156" x="81.38" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="81.38" y=".65" width=".71" height=".71"/>
+          <rect class="st138" x="82.08" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="82.08" y=".65" width=".71" height=".71"/>
+          <rect class="st139" x="82.79" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="82.79" y=".65" width=".71" height=".71"/>
+          <rect class="st107" x="83.5" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="83.5" y=".65" width=".71" height=".71"/>
+          <rect class="st37" x="84.21" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="84.21" y=".65" width=".71" height=".71"/>
+          <rect class="st25" x="84.91" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="84.91" y=".65" width=".71" height=".71"/>
+          <rect class="st15" x="85.62" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="85.62" y=".65" width=".71" height=".71"/>
+          <rect class="st20" x="86.33" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="86.33" y=".65" width=".71" height=".71"/>
+          <rect class="st157" x="87.03" y=".65" width=".71" height=".71"/>
+          <rect class="st2" x="87.03" y=".65" width=".71" height=".71"/>
+        </g>
+      </g>
+      <rect class="st3" x="59.46" y=".65" width="28.27" height="4.24"/>
+    </g>
+  </g>
+  <path class="st4" d="M60.34,1v3.54c0,.06.04.1.1.1h3.17c.62,0,1.1-.45,1.1-1.05v-1.66c0-.62-.49-1.06-1.14-1.06h-3.11c-.07,0-.12.06-.12.12,0,0,0,0,0,0ZM61.61,1.98h1.66c.1,0,.17.07.17.17v1.21c0,.1-.08.19-.18.19h-1.64v-1.57ZM65.9,1.86c-.51,0-.88.35-.88.83v1.09c0,.51.43.88.9.88h2.25c.06,0,.11-.04.11-.11v-.64c0-.06-.05-.1-.11-.1h-1.99c-.1,0-.1-.2-.02-.2h1.45c.44,0,.72-.26.72-.64v-.3c0-.44-.39-.8-.84-.8h-1.59.01s0,0,0,0h0ZM66.2,2.68h.96c.1,0,.1.19.02.19h-1.03c-.06,0-.04-.19.06-.19,0,0,0,0,0,0ZM68.68,1.98v2.58c0,.05.04.09.09.09h.89c.05,0,.09-.04.09-.09v-1.72c0-.08.06-.14.14-.14h.86c.09,0,.17.07.17.16v1.69c0,.06.04.1.1.1h.9c.05,0,.1-.04.1-.1v-1.85c0-.48-.38-.84-.88-.84h-2.35c-.06,0-.11.05-.11.11h0,0ZM73.15,1.86c-.54,0-.9.34-.9.79v.22c0,.47.36.74.83.74h1.31c.12,0,.11.19,0,.19h-2.03c-.06,0-.1.04-.1.1v.65c0,.06.04.1.1.1h2.24c.56,0,.97-.37.97-.81v-.22c0-.47-.4-.73-.85-.73h-1.28c-.12,0-.11-.19,0-.19h1.94c.06,0,.1-.04.1-.1v-.62c0-.06-.04-.11-.11-.11,0,0-2.22,0-2.22,0ZM75.93,1.86h.76c.09,0,.16.07.16.16v2.46c0,.09-.07.16-.16.16h-.76c-.09,0-.16-.07-.16-.16v-2.46c0-.09.07-.16.16-.16ZM75.98.89h.65c.12,0,.21.09.21.21v.32c0,.12-.09.21-.21.21h-.65c-.12,0-.21-.09-.21-.21v-.32c0-.12.09-.21.21-.21ZM78.19.89c-.65,0-1.1.43-1.1,1.05v1.64c0,.63.48,1.08,1.11,1.08h2.46c.06,0,.11-.04.11-.11v-.87c0-.06-.04-.11-.1-.11h-2.14c-.11,0-.18-.08-.18-.18v-1.21c0-.11.07-.19.18-.19h2.14c.06,0,.11-.04.11-.11v-.86c0-.07-.05-.12-.11-.12,0,0-2.48,0-2.48,0ZM81.84,1.86c-.52,0-.87.37-.87.81v1.09c0,.51.42.88.89.88h2.28c.06,0,.1-.04.1-.1v-.64c0-.06-.04-.1-.1-.1h-2c-.11,0-.11-.2-.01-.2h1.45c.43,0,.71-.24.71-.62v-.32c0-.45-.39-.8-.83-.8h-1.62,0s0,0,0,0h0ZM82.16,2.68h.99c.1,0,.09.2.02.2h-1.08c-.07,0-.04-.2.07-.2ZM84.68.89h.77c.09,0,.16.07.16.16v3.44c0,.09-.07.16-.16.16h-.77c-.09,0-.16-.07-.16-.16V1.05c0-.09.07-.16.16-.16ZM86.01.89h.79c.09,0,.18.08.18.18v3.41c0,.09-.08.18-.18.18h-.79c-.09,0-.18-.08-.18-.18V1.06c0-.09.08-.18.18-.18Z"/>
+</svg>
