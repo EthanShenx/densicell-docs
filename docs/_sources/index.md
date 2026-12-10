@@ -61,6 +61,7 @@ API <api/index>
 :caption: Project
 :maxdepth: 1
 
+training
 authors
 GitHub <https://github.com/BIA4-course/2026-27-Group-07>
 ```
