@@ -32,6 +32,16 @@ To try DensiCell, follow the {doc}`quick start <quick-start>` with a bundled ima
 
 The {doc}`Python API reference <api/index>` lists the analysis, plotting and export functions. The {doc}`spatial plotting tutorial <spatial-plots>` shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.
 
+## How the V3 model works
+
+DensiCell combines density estimates from a residual U-Net and a fluorescence peak model. It calibrates the combined density map and sums its values to estimate the number of nuclei in the full field or a selected region.
+
+```{figure} ../../figures/DensiCell_model_architecture.webp
+:alt: DensiCell V3 architecture from fluorescence image preprocessing through parallel U-Net and fluorescence peak predictions, density map fusion, and regional count estimation.
+
+{download}`Download the full-resolution architecture diagram (PNG) <../../figures/DensiCell_model_architecture.png>`
+```
+
 ```{toctree}
 :caption: Getting started
 :maxdepth: 1

@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=913f04e1"></script>
+    <script src="_static/documentation_options.js?v=04317213"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -176,6 +176,7 @@
 <li class="toctree-l1"><a class="reference internal" href="comparing-fields.html">Compare microscopy fields on a shared density scale</a></li>
 <li class="toctree-l1"><a class="reference internal" href="comparing-experimental-groups.html">Comparing experimental groups</a></li>
 </ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">How the V3 model works</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="api/index.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="api/analysis.html">Analysis</a></li>
@@ -269,8 +270,8 @@
                   
   
   <nav class="project-badges" aria-label="DensiCell package and notebook">
-    <a class="badge-release" href="https://pypi.org/project/densicell/0.4.0.39/" aria-label="DensiCell 0.4.0.39 on PyPI">
-      <span>PyPI</span> <strong>v0.4.0.39</strong>
+    <a class="badge-release" href="https://pypi.org/project/densicell/0.4.0.40/" aria-label="DensiCell 0.4.0.40 on PyPI">
+      <span>PyPI</span> <strong>v0.4.0.40</strong>
     </a>
     <a class="badge-python" href="installation.html" aria-label="Installation for Python >=3.11">
       <span>Python</span> <strong>≥3.11</strong>
@@ -307,6 +308,15 @@
 </figure>
 <p>To try DensiCell, follow the <a class="reference internal" href="quick-start.html"><span class="doc">quick start</span></a> with a bundled image. Pass its path to <code class="docutils literal notranslate"><span class="pre">dc.analyze()</span></code> and plot the result with <code class="docutils literal notranslate"><span class="pre">dc.pl.density()</span></code>. You can also explore that image step by step in your browser, from the whole-field count to side-by-side crops of two grid regions. Follow the <a class="reference internal" href="gui-version.html#guided-analysis"><span class="std std-ref">guided GUI analysis</span></a>.</p>
 <p>The <a class="reference internal" href="api/index.html"><span class="doc">Python API reference</span></a> lists the analysis, plotting and export functions. The <a class="reference internal" href="spatial-plots.html"><span class="doc">spatial plotting tutorial</span></a> shows how to locate crowded patches, measure the area they occupy, and compare two fields on a shared scale.</p>
+<section id="how-the-v3-model-works">
+<h2>How the V3 model works<a class="headerlink" href="#how-the-v3-model-works" title="Link to this heading">#</a></h2>
+<p>DensiCell combines density estimates from a residual U-Net and a fluorescence peak model. It calibrates the combined density map and sums its values to estimate the number of nuclei in the full field or a selected region.</p>
+<figure class="align-default" id="id2">
+<img alt="DensiCell V3 architecture from fluorescence image preprocessing through parallel U-Net and fluorescence peak predictions, density map fusion, and regional count estimation." src="_images/DensiCell_model_architecture.webp" />
+<figcaption>
+<p><span class="caption-text"><a class="reference download internal" download="" href="_downloads/061e6980c19e7e2ca4ab2ccf95f37fa1/DensiCell_model_architecture.png"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">the</span> <span class="pre">full-resolution</span> <span class="pre">architecture</span> <span class="pre">diagram</span> <span class="pre">(PNG)</span></code></a></span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
 <div class="toctree-wrapper compound">
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
 <ul>
@@ -344,6 +354,7 @@
 </div>
 <img alt="" class="no-scaled-link" src="_images/foot-logo.svg" style="width: 100%;" />
 </section>
+</section>
 
 
 
@@ -371,6 +382,26 @@
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-the-v3-model-works">How the V3 model works</a><ul class="pst-show_toc_level nav section-nav flex-column">
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>
