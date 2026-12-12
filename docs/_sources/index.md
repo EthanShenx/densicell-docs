@@ -49,6 +49,14 @@ GUI version <gui-version>
 ```
 
 ```{toctree}
+:caption: Benchmark
+:maxdepth: 1
+
+benchmark-software-comparison
+benchmark-robustness
+```
+
+```{toctree}
 :caption: Use cases
 :maxdepth: 1
 
