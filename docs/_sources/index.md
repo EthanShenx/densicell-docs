@@ -69,6 +69,7 @@ API <api/index>
 
 benchmark-software-comparison
 benchmark-robustness
+benchmark-fusion-ablation
 ```
 
 ```{toctree}

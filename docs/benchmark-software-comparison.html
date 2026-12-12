@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=9124f0c2"></script>
+    <script src="_static/documentation_options.js?v=db82713c"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -187,6 +187,7 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Software comparison</a></li>
 <li class="toctree-l1"><a class="reference internal" href="benchmark-robustness.html">Robustness across imaging conditions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="benchmark-fusion-ablation.html">V3 fusion ablation</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Project</span></p>
 <ul class="nav bd-sidenav">
@@ -290,14 +291,63 @@
   
   <section id="software-comparison">
 <h1>Software comparison<a class="headerlink" href="#software-comparison" title="Link to this heading">#</a></h1>
-<p>This benchmark compares DensiCell V3 with ilastik, CellProfiler and QuPath on annotated fluorescence images of U2OS nuclei. DensiCell and ilastik estimate density directly. CellProfiler and QuPath detect nuclei, and their detections are used to calculate density and spatial measurements.</p>
+<p>Five workflows were evaluated on the same 39 Hoechst-stained U2OS fields from four held-out BBBC039 plates, with 5,135 annotated nuclei. DensiCell V3, ilastik and a PyTorch reimplementation of C-FCRN+Aux supplied density maps. CellProfiler and QuPath supplied nucleus centres, which were converted into density maps. These fields were previously examined during DensiCell development.</p>
 <figure class="align-default" id="id1">
-<img alt="Comparison of four tools on local and field density error, hotspot F1, and regional variation error. DensiCell V3 has the lowest local and field density errors, QuPath has the highest hotspot F1, and CellProfiler has the lowest regional variation error." src="_images/DensiCell_software_comparison.png" />
+<img alt="Comparison of five workflows. DensiCell V3 has the lowest local and whole-field density errors and the highest relative hotspot F1. CellProfiler has the lowest regional CV error." src="_images/software-comparison.png" />
 <figcaption>
-<p><span class="caption-text">Software comparison on four measures of density and spatial heterogeneity. <a class="reference download internal" download="" href="_downloads/ff7bf4a4b148813b90fe801ddbd96cf9/DensiCell_software_comparison.png"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">the</span> <span class="pre">full-resolution</span> <span class="pre">figure</span></code></a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+<p><span class="caption-text">Bar lengths show mean scores across the 39 test fields. Colours show each workflow’s rank for that metric, with 1 as the best rank. <a class="reference download internal" download="" href="_downloads/abbbf98e84d8b664305049d36e2045e9/software-comparison.png"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">the</span> <span class="pre">full-resolution</span> <span class="pre">figure</span></code></a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>DensiCell V3 had the lowest mean absolute error (MAE) for local density (0.609) and whole-field density (0.242). QuPath had the highest hotspot F1 (0.753), and CellProfiler had the lowest error in the regional coefficient of variation (0.044, compared with 0.046 for DensiCell V3). Lower values indicate better agreement for the error measures, and higher F1 indicates better agreement in hotspot locations.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Workflow</p></th>
+<th class="head text-right"><p>Local density MAE</p></th>
+<th class="head text-right"><p>Whole-field density MAE</p></th>
+<th class="head text-right"><p>Relative hotspot F1</p></th>
+<th class="head text-right"><p>Regional CV error</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DensiCell V3</p></td>
+<td class="text-right"><p><strong>0.609</strong></p></td>
+<td class="text-right"><p><strong>0.242</strong></p></td>
+<td class="text-right"><p><strong>0.750</strong></p></td>
+<td class="text-right"><p>0.046</p></td>
+</tr>
+<tr class="row-odd"><td><p>CellProfiler</p></td>
+<td class="text-right"><p>0.706</p></td>
+<td class="text-right"><p>0.274</p></td>
+<td class="text-right"><p>0.728</p></td>
+<td class="text-right"><p><strong>0.044</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>QuPath</p></td>
+<td class="text-right"><p>0.782</p></td>
+<td class="text-right"><p>0.362</p></td>
+<td class="text-right"><p>0.690</p></td>
+<td class="text-right"><p>0.086</p></td>
+</tr>
+<tr class="row-odd"><td><p>ilastik</p></td>
+<td class="text-right"><p>0.858</p></td>
+<td class="text-right"><p>0.263</p></td>
+<td class="text-right"><p>0.617</p></td>
+<td class="text-right"><p>0.133</p></td>
+</tr>
+<tr class="row-even"><td><p>C-FCRN+Aux</p></td>
+<td class="text-right"><p>1.315</p></td>
+<td class="text-right"><p>0.606</p></td>
+<td class="text-right"><p>0.474</p></td>
+<td class="text-right"><p>0.120</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The two mean absolute errors (MAEs) are in nuclei per 10,000 native pixels². Local density and the regional coefficient of variation (CV) use an 8 × 8 grid. Lower errors and higher F1 indicate better agreement. DensiCell V3 ranked first when all four measures were weighted equally.</p>
+<p>Relative hotspot F1 follows the GUI’s scoring rule. Prediction and reference maps are each smoothed with a boundary-corrected Gaussian (σ = 24 pixels). Pixels strictly above 1.5 times their own map’s mean are hotspots. F1 is averaged across fields where it is defined.</p>
+<section id="local-density-accuracy">
+<h2>Local density accuracy<a class="headerlink" href="#local-density-accuracy" title="Link to this heading">#</a></h2>
+<p>Spreading each DensiCell estimate uniformly across its field kept whole-field density MAE at 0.242 and increased local density MAE from 0.609 to 1.594. The Otsu connected-component baseline had a local MAE of 1.045, and the uniform training-mean baseline had a local MAE of 1.837.</p>
+<p>The numerical exports, paired comparisons and scoring protocol are in the <a class="reference external" href="https://github.com/BIA4-course/2026-27-Group-07/blob/635af1cbdaf349786c651de060dbbbb8331cd4d6/benchmarks/DensiCell_Benchmarks.ipynb">DensiCell benchmark notebook</a>.</p>
+</section>
 </section>
 
 
@@ -335,6 +385,24 @@
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#local-density-accuracy">Local density accuracy</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>
