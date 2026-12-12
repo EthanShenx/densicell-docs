@@ -49,14 +49,6 @@ GUI version <gui-version>
 ```
 
 ```{toctree}
-:caption: Benchmark
-:maxdepth: 1
-
-benchmark-software-comparison
-benchmark-robustness
-```
-
-```{toctree}
 :caption: Use cases
 :maxdepth: 1
 
@@ -69,6 +61,14 @@ comparing-experimental-groups
 :maxdepth: 1
 
 API <api/index>
+```
+
+```{toctree}
+:caption: Benchmark
+:maxdepth: 1
+
+benchmark-software-comparison
+benchmark-robustness
 ```
 
 ```{toctree}
