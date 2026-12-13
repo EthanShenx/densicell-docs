@@ -46,3 +46,5 @@ Use `analyze_batch` to analyze folders, attach sample metadata and write a repor
 | {py:func}`densicell.api.analyze_inputs` | Collect results, per-image errors and the model profile in memory. |
 | {py:func}`densicell.exports.export_batch` | Write a report and tables from results already in memory. |
 | {py:func}`densicell.exports.export_image` | Save one field’s maps, images, measurements and settings. |
+
+For the training, count calibration, and evaluation functions, see the {doc}`V3 training guide <../training>`.

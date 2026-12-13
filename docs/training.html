@@ -42,7 +42,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="_static/documentation_options.js?v=607ef321"></script>
+    <script src="_static/documentation_options.js?v=678ce248"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -305,6 +305,29 @@ python<span class="w"> </span>scripts/reproduce_v3.py<span class="w"> </span>--o
 </pre></div>
 </div>
 <p>The training guide lists the exact settings and describes how to evaluate the frozen weights on the historical test plates. <a class="reference external" href="https://github.com/BIA4-course/2026-27-Group-07/blob/main/docs/TRAINING.md#train-and-refine-the-u-net">Training settings and evaluation</a></p>
+<section id="python-entry-points">
+<h2>Python entry points<a class="headerlink" href="#python-entry-points" title="Link to this heading">#</a></h2>
+<p>The reproduction script coordinates these functions and adds the V3-specific recipe and model selection.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>Output</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">densicell.training.train(manifest_path,</span> <span class="pre">output,</span> <span class="pre">config)</span></code></p></td>
+<td><p>Fits a network using a <code class="docutils literal notranslate"><span class="pre">TrainingConfig</span></code> and returns the path to the best validation checkpoint. The run directory also contains the configuration and epoch history.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">densicell.calibration.calibrate(manifest_path,</span> <span class="pre">checkpoint,</span> <span class="pre">output,</span> <span class="pre">config=None)</span></code></p></td>
+<td><p>Fits a count multiplier on validation fields and writes a separate calibrated checkpoint with a CSV and a JSON summary.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">densicell.evaluation.evaluate(manifest_path,</span> <span class="pre">checkpoint,</span> <span class="pre">output,</span> <span class="pre">split=&quot;validation&quot;,</span> <span class="pre">config=None)</span></code></p></td>
+<td><p>Scores a prepared split and returns summary metrics. It also writes per-image metrics, plots, and an HTML report. Pass <code class="docutils literal notranslate"><span class="pre">split=&quot;test&quot;</span></code> to score the held-out labels after freezing the model.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
 </section>
 
 
@@ -342,6 +365,24 @@ python<span class="w"> </span>scripts/reproduce_v3.py<span class="w"> </span>--o
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-entry-points">Python entry points</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

@@ -19,3 +19,13 @@ dc.pl.density(result)
 ```
 
 The training guide lists the exact settings and describes how to evaluate the frozen weights on the historical test plates. [Training settings and evaluation](https://github.com/BIA4-course/2026-27-Group-07/blob/main/docs/TRAINING.md#train-and-refine-the-u-net)
+
+## Python entry points
+
+The reproduction script coordinates these functions and adds the V3-specific recipe and model selection.
+
+| Function | Output |
+| --- | --- |
+| `densicell.training.train(manifest_path, output, config)` | Fits a network using a `TrainingConfig` and returns the path to the best validation checkpoint. The run directory also contains the configuration and epoch history. |
+| `densicell.calibration.calibrate(manifest_path, checkpoint, output, config=None)` | Fits a count multiplier on validation fields and writes a separate calibrated checkpoint with a CSV and a JSON summary. |
+| `densicell.evaluation.evaluate(manifest_path, checkpoint, output, split="validation", config=None)` | Scores a prepared split and returns summary metrics. It also writes per-image metrics, plots, and an HTML report. Pass `split="test"` to score the held-out labels after freezing the model. |
