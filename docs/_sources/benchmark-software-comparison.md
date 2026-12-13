@@ -23,5 +23,3 @@ Relative hotspot F1 follows the GUI’s scoring rule. Prediction and reference m
 ## Local density accuracy
 
 Spreading each DensiCell estimate uniformly across its field kept whole-field density MAE at 0.242 and increased local density MAE from 0.609 to 1.594. The Otsu connected-component baseline had a local MAE of 1.045, and the uniform training-mean baseline had a local MAE of 1.837.
-
-The numerical exports, paired comparisons and scoring protocol are in the [DensiCell benchmark notebook](https://github.com/BIA4-course/2026-27-Group-07/blob/635af1cbdaf349786c651de060dbbbb8331cd4d6/benchmarks/DensiCell_Benchmarks.ipynb).

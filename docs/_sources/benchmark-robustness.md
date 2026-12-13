@@ -13,5 +13,3 @@ The printed values are field means. Larger, darker symbols indicate better perfo
 **Image quality.** Adding Gaussian noise with a standard deviation of 5% of the robust intensity range raised local density MAE from 0.609 to 3.041 and dropped F1 from 0.750 to 0.194. Retaining 10% of the original contrast gave a local MAE of 0.608 and an F1 of 0.750.
 
 **Cell cultures and acquisition.** Relative hotspot F1 was 0.677 across 41 HaCaT fields and 0.731 across eight neuroblastoma fields, compared with 0.750 for the 39 Hoechst-stained U2OS fields. Local density MAE was 3.336 for widefield DAPI and 3.155 for laser-scanning DAPI. The acquisition groups differ in cell culture and specimen preparation, so these results describe the tested cohorts.
-
-Field counts, uncertainty intervals and representative fields are available in the [DensiCell benchmark notebook](https://github.com/BIA4-course/2026-27-Group-07/blob/635af1cbdaf349786c651de060dbbbb8331cd4d6/benchmarks/DensiCell_Benchmarks.ipynb).
