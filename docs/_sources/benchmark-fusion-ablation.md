@@ -19,5 +19,3 @@ The released blend had the lowest composite error, and the 75% blend had the hig
 ## Validation results
 
 Each held-out validation plate used a count scale fitted on the other three plates. The 75% blend had the lowest validation composite error (0.742 against the V2 reference). Relative hotspot F1 was 0.796 for the 75% blend and 0.800 for the peak-only model.
-
-The full results and per-field scores are in the [V3 fusion ablation notebook](https://github.com/BIA4-course/2026-27-Group-07/blob/635af1cbdaf349786c651de060dbbbb8331cd4d6/benchmarks/DensiCell_V3_Fusion_Ablation.ipynb).
